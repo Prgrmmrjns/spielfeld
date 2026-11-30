@@ -3,7 +3,7 @@
     {
       "name": "blend_2022",
       "n": 306,
-      "log_loss": 0.9959418771351645,
+      "log_loss": 0.9959418771351647,
       "brier": 0.5944976890319831,
       "accuracy": 0.5294117647058824,
       "season": 2022,
@@ -12,15 +12,15 @@
     {
       "name": "lgbm_2022",
       "n": 306,
-      "log_loss": 1.0392375448883902,
-      "brier": 0.6261828241179691,
-      "accuracy": 0.4934640522875817,
+      "log_loss": 1.0346454151450792,
+      "brier": 0.6209461904865757,
+      "accuracy": 0.477124183006536,
       "season": 2022
     },
     {
       "name": "book_2022",
       "n": 306,
-      "log_loss": 0.9959418771351645,
+      "log_loss": 0.9959418771351647,
       "brier": 0.5944976890319831,
       "accuracy": 0.5294117647058824,
       "season": 2022
@@ -29,31 +29,31 @@
       "name": "elo_2022",
       "n": 306,
       "log_loss": 0.9956197078694733,
-      "brier": 0.5964904777588493,
+      "brier": 0.5964904777588492,
       "accuracy": 0.5065359477124183,
       "season": 2022
     },
     {
       "name": "blend_2023",
       "n": 306,
-      "log_loss": 0.9462014426489984,
-      "brier": 0.559730719452223,
-      "accuracy": 0.5424836601307189,
+      "log_loss": 0.9490786521402697,
+      "brier": 0.5617584663677782,
+      "accuracy": 0.545751633986928,
       "season": 2023,
-      "blend_w": 0.8500000000000001
+      "blend_w": 0.8
     },
     {
       "name": "lgbm_2023",
       "n": 306,
-      "log_loss": 0.992828822249437,
-      "brier": 0.5890875688538493,
-      "accuracy": 0.5163398692810458,
+      "log_loss": 1.0039758956352818,
+      "brier": 0.5954280116694857,
+      "accuracy": 0.5065359477124183,
       "season": 2023
     },
     {
       "name": "book_2023",
       "n": 306,
-      "log_loss": 0.9469881851356313,
+      "log_loss": 0.9469881851356311,
       "brier": 0.5599993244378401,
       "accuracy": 0.5424836601307189,
       "season": 2023
@@ -69,24 +69,24 @@
     {
       "name": "blend_2024",
       "n": 306,
-      "log_loss": 0.9905308614188482,
-      "brier": 0.591771820721003,
-      "accuracy": 0.5163398692810458,
+      "log_loss": 0.9900288585781899,
+      "brier": 0.5912994385243137,
+      "accuracy": 0.5196078431372549,
       "season": 2024,
-      "blend_w": 0.9
+      "blend_w": 1.0
     },
     {
       "name": "lgbm_2024",
       "n": 306,
-      "log_loss": 1.0434749439799043,
-      "brier": 0.6255240064580163,
-      "accuracy": 0.48366013071895425,
+      "log_loss": 1.0495307000236738,
+      "brier": 0.6276941254722517,
+      "accuracy": 0.477124183006536,
       "season": 2024
     },
     {
       "name": "book_2024",
       "n": 306,
-      "log_loss": 0.9900288585781897,
+      "log_loss": 0.9900288585781899,
       "brier": 0.5912994385243137,
       "accuracy": 0.5196078431372549,
       "season": 2024
@@ -111,9 +111,9 @@
     {
       "name": "lgbm_2025",
       "n": 306,
-      "log_loss": 1.0079114167458543,
-      "brier": 0.5931540191864926,
-      "accuracy": 0.5163398692810458,
+      "log_loss": 1.0114877342903277,
+      "brier": 0.5969998053365884,
+      "accuracy": 0.4934640522875817,
       "season": 2025
     },
     {
@@ -134,167 +134,215 @@
     },
     {
       "name": "blend_2026",
-      "n": 90,
-      "log_loss": 0.9641078403059822,
-      "brier": 0.5721749240743509,
-      "accuracy": 0.5777777777777777,
+      "n": 99,
+      "log_loss": 0.9891928169968927,
+      "brier": 0.5904823513267168,
+      "accuracy": 0.5555555555555556,
       "season": 2026,
       "blend_w": 1.0
     },
     {
       "name": "lgbm_2026",
-      "n": 90,
-      "log_loss": 0.9856257704937941,
-      "brier": 0.589978525665851,
-      "accuracy": 0.5444444444444444,
+      "n": 99,
+      "log_loss": 1.0456564876331147,
+      "brier": 0.6242336262193231,
+      "accuracy": 0.46464646464646464,
       "season": 2026
     },
     {
       "name": "book_2026",
-      "n": 90,
-      "log_loss": 0.9641078403059822,
-      "brier": 0.5721749240743509,
-      "accuracy": 0.5777777777777777,
+      "n": 99,
+      "log_loss": 0.9891928169968927,
+      "brier": 0.5904823513267168,
+      "accuracy": 0.5555555555555556,
       "season": 2026
     },
     {
       "name": "elo_2026",
-      "n": 90,
-      "log_loss": 0.9501739650352025,
-      "brier": 0.5679047239281694,
-      "accuracy": 0.5777777777777777,
+      "n": 99,
+      "log_loss": 0.9711248183962464,
+      "brier": 0.5831499283678965,
+      "accuracy": 0.5454545454545454,
       "season": 2026
     }
   ],
   "overall": {
     "model": {
       "name": "blend_oof",
-      "n": 1314,
-      "log_loss": 0.9709769264741592,
-      "brier": 0.576890427381386,
-      "accuracy": 0.5372907153729072
+      "n": 1323,
+      "log_loss": 0.9733566726207761,
+      "brier": 0.5785880368841779,
+      "accuracy": 0.5374149659863946
     },
     "lgbm_only": {
       "name": "lgbm_oof",
-      "n": 1314,
-      "log_loss": 1.018449660632191,
-      "brier": 0.607219393764477,
-      "accuracy": 0.5053272450532724
+      "n": 1323,
+      "log_loss": 1.026462399300494,
+      "brier": 0.611312152443668,
+      "accuracy": 0.48677248677248675
     },
     "elo": {
       "name": "elo_oof",
-      "n": 1314,
-      "log_loss": 0.9970929830634873,
-      "brier": 0.5960849717763838,
-      "accuracy": 0.5136986301369864
+      "n": 1323,
+      "log_loss": 0.9983415570018763,
+      "brier": 0.5970340670212053,
+      "accuracy": 0.5117157974300831
     },
     "bookmaker": {
       "name": "book_oof",
-      "n": 1314,
-      "log_loss": 0.9710432357067834,
-      "brier": 0.576842972414424,
-      "accuracy": 0.5380517503805176
+      "n": 1323,
+      "log_loss": 0.9728731632455536,
+      "brier": 0.5781811605194304,
+      "accuracy": 0.5366591080876795
     },
     "calibration_home": {
       "fraction_positives": [
-        0.13333333333333333,
-        0.23780487804878048,
-        0.31097560975609756,
-        0.4146341463414634,
-        0.4695121951219512,
-        0.5487804878048781,
-        0.5975609756097561,
-        0.793939393939394
+        0.13855421686746988,
+        0.23636363636363636,
+        0.3212121212121212,
+        0.4036144578313253,
+        0.4727272727272727,
+        0.5515151515151515,
+        0.5757575757575758,
+        0.8012048192771084
       ],
       "mean_predicted": [
-        0.17480209187907023,
-        0.29412172861932545,
-        0.3565728867677053,
-        0.40943387883750143,
-        0.45965469300391654,
-        0.5269647394119301,
-        0.6164282611240457,
-        0.7597236906641869
+        0.1748093640150186,
+        0.29401602883555433,
+        0.3568179039601023,
+        0.4097314880536615,
+        0.46184548214403437,
+        0.5287853954101112,
+        0.6154518004138391,
+        0.7619444528051986
       ]
     },
-    "mean_blend_weight": 0.95
+    "mean_blend_weight": 0.96
   },
   "feature_importance": [
     {
       "feature": "elo_home",
-      "importance": 639
-    },
-    {
-      "feature": "elo_away",
-      "importance": 625
+      "importance": 486
     },
     {
       "feature": "elo_diff",
-      "importance": 539
+      "importance": 339
     },
     {
       "feature": "form_gd_away_5",
-      "importance": 456
+      "importance": 336
+    },
+    {
+      "feature": "elo_away",
+      "importance": 334
     },
     {
       "feature": "gd_away",
-      "importance": 403
-    },
-    {
-      "feature": "gd_home",
-      "importance": 356
-    },
-    {
-      "feature": "pts_away",
-      "importance": 351
-    },
-    {
-      "feature": "form_pts_away_10",
-      "importance": 333
-    },
-    {
-      "feature": "form_gd_home_5",
-      "importance": 324
-    },
-    {
-      "feature": "form_pts_home_10",
-      "importance": 311
-    },
-    {
-      "feature": "pts_home",
-      "importance": 310
-    },
-    {
-      "feature": "away_form_away_5",
-      "importance": 283
-    },
-    {
-      "feature": "pts_diff",
-      "importance": 259
+      "importance": 280
     },
     {
       "feature": "form_pts_home_5",
+      "importance": 256
+    },
+    {
+      "feature": "gd_home",
       "importance": 251
     },
     {
-      "feature": "form_pts_away_5",
-      "importance": 247
+      "feature": "h2h_home_win_rate",
+      "importance": 250
+    },
+    {
+      "feature": "scorer_depth_home",
+      "importance": 229
+    },
+    {
+      "feature": "away_form_away_5",
+      "importance": 217
+    },
+    {
+      "feature": "squad_goals_home_5",
+      "importance": 214
+    },
+    {
+      "feature": "form_gd_home_5",
+      "importance": 213
+    },
+    {
+      "feature": "squad_goals_away_5",
+      "importance": 209
+    },
+    {
+      "feature": "form_pts_home_10",
+      "importance": 208
+    },
+    {
+      "feature": "pts_away",
+      "importance": 208
+    },
+    {
+      "feature": "form_pts_away_10",
+      "importance": 196
+    },
+    {
+      "feature": "rest_days_home",
+      "importance": 195
+    },
+    {
+      "feature": "scorer_depth_away",
+      "importance": 194
     },
     {
       "feature": "home_form_home_5",
-      "importance": 245
+      "importance": 191
     },
     {
-      "feature": "rank_diff",
-      "importance": 177
+      "feature": "top_scorer_goals_home",
+      "importance": 182
     },
     {
-      "feature": "rank_home",
+      "feature": "player_strength_diff",
+      "importance": 172
+    },
+    {
+      "feature": "pts_diff",
       "importance": 169
     },
     {
+      "feature": "pts_home",
+      "importance": 162
+    },
+    {
+      "feature": "h2h_games",
+      "importance": 153
+    },
+    {
+      "feature": "top_scorer_goals_away",
+      "importance": 141
+    },
+    {
+      "feature": "form_pts_away_5",
+      "importance": 131
+    },
+    {
+      "feature": "rank_diff",
+      "importance": 126
+    },
+    {
+      "feature": "rank_home",
+      "importance": 120
+    },
+    {
       "feature": "rank_away",
-      "importance": 168
+      "importance": 92
+    },
+    {
+      "feature": "rest_days_away",
+      "importance": 89
+    },
+    {
+      "feature": "rest_diff",
+      "importance": 62
     }
   ],
   "feature_cols": [
@@ -306,6 +354,18 @@
     "form_pts_away_10",
     "home_form_home_5",
     "away_form_away_5",
+    "rest_days_home",
+    "rest_days_away",
+    "rest_diff",
+    "h2h_home_win_rate",
+    "h2h_games",
+    "squad_goals_home_5",
+    "squad_goals_away_5",
+    "top_scorer_goals_home",
+    "top_scorer_goals_away",
+    "scorer_depth_home",
+    "scorer_depth_away",
+    "player_strength_diff",
     "rank_home",
     "rank_away",
     "pts_home",
@@ -318,7 +378,7 @@
     "elo_away",
     "elo_diff"
   ],
-  "blend_weight": 0.75,
-  "n_train": 2232,
+  "blend_weight": 0.8500000000000001,
+  "n_train": 2241,
   "notes": "LightGBM trains on non-odds features only; final probabilities are a learned blend with bookmaker implied odds to preserve market calibration."
 }

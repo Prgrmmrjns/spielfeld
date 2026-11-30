@@ -3,20 +3,20 @@
     "player_id": 18661,
     "player_name": "N. F\u00fcllkrug",
     "team_slug": "bremen",
-    "goals": 47,
-    "matches_scored": 38,
-    "last_goal": "2026-11-22 16:30:00+00:00",
-    "goals_120d": 10,
+    "goals": 48,
+    "matches_scored": 39,
+    "last_goal": "2026-11-27 19:30:00+00:00",
+    "goals_120d": 11,
     "team_name": "Werder Bremen"
   },
   {
     "player_id": 18331,
     "player_name": "P. Schick",
     "team_slug": "leverkusen",
-    "goals": 99,
-    "matches_scored": 77,
-    "last_goal": "2026-11-21 14:30:00+00:00",
-    "goals_120d": 9,
+    "goals": 100,
+    "matches_scored": 78,
+    "last_goal": "2026-11-29 18:30:00+00:00",
+    "goals_120d": 10,
     "team_name": "Bayer Leverkusen"
   },
   {
@@ -30,6 +30,26 @@
     "team_name": "FC Augsburg"
   },
   {
+    "player_id": 18976,
+    "player_name": "P. Tietz",
+    "team_slug": "mainz",
+    "goals": 24,
+    "matches_scored": 21,
+    "last_goal": "2026-11-28 14:30:00+00:00",
+    "goals_120d": 7,
+    "team_name": "Mainz 05"
+  },
+  {
+    "player_id": 23685,
+    "player_name": "Younes Ebnoutalib",
+    "team_slug": "frankfurt",
+    "goals": 8,
+    "matches_scored": 6,
+    "last_goal": "2026-11-28 17:30:00+00:00",
+    "goals_120d": 7,
+    "team_name": "Eintracht Frankfurt"
+  },
+  {
     "player_id": 19126,
     "player_name": "J. Burkardt",
     "team_slug": "frankfurt",
@@ -38,6 +58,16 @@
     "last_goal": "2026-11-21 14:30:00+00:00",
     "goals_120d": 6,
     "team_name": "Eintracht Frankfurt"
+  },
+  {
+    "player_id": 18782,
+    "player_name": "C. Nkunku",
+    "team_slug": "leipzig",
+    "goals": 41,
+    "matches_scored": 32,
+    "last_goal": "2026-11-29 14:30:00+00:00",
+    "goals_120d": 6,
+    "team_name": "RB Leipzig"
   },
   {
     "player_id": 23135,
@@ -50,14 +80,24 @@
     "team_name": "Bayern M\u00fcnchen"
   },
   {
-    "player_id": 18976,
-    "player_name": "P. Tietz",
-    "team_slug": "mainz",
-    "goals": 23,
-    "matches_scored": 20,
-    "last_goal": "2026-11-07 14:30:00+00:00",
+    "player_id": 18472,
+    "player_name": "I. Matanovic",
+    "team_slug": "freiburg",
+    "goals": 18,
+    "matches_scored": 14,
+    "last_goal": "2026-11-29 14:30:00+00:00",
     "goals_120d": 6,
-    "team_name": "Mainz 05"
+    "team_name": "SC Freiburg"
+  },
+  {
+    "player_id": 19605,
+    "player_name": "F. Nmecha",
+    "team_slug": "dortmund",
+    "goals": 16,
+    "matches_scored": 13,
+    "last_goal": "2026-11-29 18:30:00+00:00",
+    "goals_120d": 6,
+    "team_name": "Borussia Dortmund"
   },
   {
     "player_id": 7906,
@@ -70,16 +110,6 @@
     "team_name": "RB Leipzig"
   },
   {
-    "player_id": 23685,
-    "player_name": "Younes Ebnoutalib",
-    "team_slug": "frankfurt",
-    "goals": 7,
-    "matches_scored": 5,
-    "last_goal": "2026-11-01 16:30:00+00:00",
-    "goals_120d": 6,
-    "team_name": "Eintracht Frankfurt"
-  },
-  {
     "player_id": 18339,
     "player_name": "E. Demirovic",
     "team_slug": "stuttgart",
@@ -90,34 +120,14 @@
     "team_name": "VfB Stuttgart"
   },
   {
-    "player_id": 18782,
-    "player_name": "C. Nkunku",
-    "team_slug": "leipzig",
-    "goals": 40,
-    "matches_scored": 31,
-    "last_goal": "2026-11-07 14:30:00+00:00",
+    "player_id": 21344,
+    "player_name": "S. El Mala",
+    "team_slug": "koeln",
+    "goals": 18,
+    "matches_scored": 17,
+    "last_goal": "2026-11-28 14:30:00+00:00",
     "goals_120d": 5,
-    "team_name": "RB Leipzig"
-  },
-  {
-    "player_id": 18472,
-    "player_name": "I. Matanovic",
-    "team_slug": "freiburg",
-    "goals": 17,
-    "matches_scored": 13,
-    "last_goal": "2026-11-21 14:30:00+00:00",
-    "goals_120d": 5,
-    "team_name": "SC Freiburg"
-  },
-  {
-    "player_id": 19605,
-    "player_name": "F. Nmecha",
-    "team_slug": "dortmund",
-    "goals": 15,
-    "matches_scored": 12,
-    "last_goal": "2026-11-21 14:30:00+00:00",
-    "goals_120d": 5,
-    "team_name": "Borussia Dortmund"
+    "team_name": "1. FC K\u00f6ln"
   },
   {
     "player_id": 22891,
@@ -140,6 +150,16 @@
     "team_name": "SC Freiburg"
   },
   {
+    "player_id": 24968,
+    "player_name": "S. Marino",
+    "team_slug": "paderborn",
+    "goals": 5,
+    "matches_scored": 3,
+    "last_goal": "2026-11-28 14:30:00+00:00",
+    "goals_120d": 5,
+    "team_name": "Paderborn"
+  },
+  {
     "player_id": 18898,
     "player_name": "H. Kane",
     "team_slug": "bayern",
@@ -160,6 +180,16 @@
     "team_name": "Bayern M\u00fcnchen"
   },
   {
+    "player_id": 18251,
+    "player_name": "M. Eggestein",
+    "team_slug": "freiburg",
+    "goals": 10,
+    "matches_scored": 10,
+    "last_goal": "2026-11-29 14:30:00+00:00",
+    "goals_120d": 4,
+    "team_name": "SC Freiburg"
+  },
+  {
     "player_id": 19101,
     "player_name": "J. Scally",
     "team_slug": "gladbach",
@@ -168,6 +198,26 @@
     "last_goal": "2026-11-06 19:30:00+00:00",
     "goals_120d": 4,
     "team_name": "Borussia M\u00f6nchengladbach"
+  },
+  {
+    "player_id": 19551,
+    "player_name": "A. Caci",
+    "team_slug": "mainz",
+    "goals": 9,
+    "matches_scored": 8,
+    "last_goal": "2026-11-28 14:30:00+00:00",
+    "goals_120d": 4,
+    "team_name": "Mainz 05"
+  },
+  {
+    "player_id": 23615,
+    "player_name": "E. Dink\u00e7i",
+    "team_slug": "bremen",
+    "goals": 5,
+    "matches_scored": 4,
+    "last_goal": "2026-11-27 19:30:00+00:00",
+    "goals_120d": 4,
+    "team_name": "Werder Bremen"
   },
   {
     "player_id": 22975,
@@ -190,6 +240,26 @@
     "team_name": "Borussia Dortmund"
   },
   {
+    "player_id": 18529,
+    "player_name": "C. Baumgartner",
+    "team_slug": "leipzig",
+    "goals": 49,
+    "matches_scored": 43,
+    "last_goal": "2026-11-29 14:30:00+00:00",
+    "goals_120d": 3,
+    "team_name": "RB Leipzig"
+  },
+  {
+    "player_id": 18968,
+    "player_name": "M. B\u00fclter",
+    "team_slug": "koeln",
+    "goals": 35,
+    "matches_scored": 28,
+    "last_goal": "2026-11-28 14:30:00+00:00",
+    "goals_120d": 3,
+    "team_name": "1. FC K\u00f6ln"
+  },
+  {
     "player_id": 18516,
     "player_name": "R. Baku",
     "team_slug": "leipzig",
@@ -200,34 +270,24 @@
     "team_name": "RB Leipzig"
   },
   {
-    "player_id": 21344,
-    "player_name": "S. El Mala",
-    "team_slug": "koeln",
-    "goals": 16,
-    "matches_scored": 16,
-    "last_goal": "2026-11-08 14:30:00+00:00",
+    "player_id": 19135,
+    "player_name": "S. Tigges",
+    "team_slug": "paderborn",
+    "goals": 14,
+    "matches_scored": 12,
+    "last_goal": "2026-11-28 14:30:00+00:00",
     "goals_120d": 3,
-    "team_name": "1. FC K\u00f6ln"
+    "team_name": "Paderborn"
   },
   {
-    "player_id": 18251,
-    "player_name": "M. Eggestein",
-    "team_slug": "freiburg",
+    "player_id": 627,
+    "player_name": "F. Rieder",
+    "team_slug": "augsburg",
     "goals": 9,
-    "matches_scored": 9,
-    "last_goal": "2026-10-11 15:30:00+00:00",
+    "matches_scored": 8,
+    "last_goal": "2026-11-29 16:30:00+00:00",
     "goals_120d": 3,
-    "team_name": "SC Freiburg"
-  },
-  {
-    "player_id": 19551,
-    "player_name": "A. Caci",
-    "team_slug": "mainz",
-    "goals": 8,
-    "matches_scored": 7,
-    "last_goal": "2026-10-24 13:30:00+00:00",
-    "goals_120d": 3,
-    "team_name": "Mainz 05"
+    "team_name": "FC Augsburg"
   },
   {
     "player_id": 20081,
@@ -290,14 +350,14 @@
     "team_name": "Hamburger SV"
   },
   {
-    "player_id": 18529,
-    "player_name": "C. Baumgartner",
-    "team_slug": "leipzig",
-    "goals": 48,
-    "matches_scored": 42,
-    "last_goal": "2026-11-07 14:30:00+00:00",
-    "goals_120d": 2,
-    "team_name": "RB Leipzig"
+    "player_id": 19677,
+    "player_name": "E. Fern\u00e1ndez",
+    "team_slug": "leverkusen",
+    "goals": 3,
+    "matches_scored": 3,
+    "last_goal": "2026-11-29 18:30:00+00:00",
+    "goals_120d": 3,
+    "team_name": "Bayer Leverkusen"
   },
   {
     "player_id": 19132,
@@ -318,6 +378,16 @@
     "last_goal": "2026-10-10 13:30:00+00:00",
     "goals_120d": 2,
     "team_name": "Hamburger SV"
+  },
+  {
+    "player_id": 18355,
+    "player_name": "G. Pr\u00f6mel",
+    "team_slug": "stuttgart",
+    "goals": 25,
+    "matches_scored": 24,
+    "last_goal": "2026-11-28 17:30:00+00:00",
+    "goals_120d": 2,
+    "team_name": "VfB Stuttgart"
   },
   {
     "player_id": 18409,
@@ -350,16 +420,6 @@
     "team_name": "Borussia M\u00f6nchengladbach"
   },
   {
-    "player_id": 19135,
-    "player_name": "S. Tigges",
-    "team_slug": "paderborn",
-    "goals": 13,
-    "matches_scored": 11,
-    "last_goal": "2026-10-17 13:30:00+00:00",
-    "goals_120d": 2,
-    "team_name": "Paderborn"
-  },
-  {
     "player_id": 18299,
     "player_name": "T. Skarke",
     "team_slug": "union",
@@ -378,6 +438,16 @@
     "last_goal": "2026-11-08 18:30:00+00:00",
     "goals_120d": 2,
     "team_name": "TSG Hoffenheim"
+  },
+  {
+    "player_id": 20147,
+    "player_name": "F. Honorat",
+    "team_slug": "gladbach",
+    "goals": 11,
+    "matches_scored": 10,
+    "last_goal": "2026-11-27 19:30:00+00:00",
+    "goals_120d": 2,
+    "team_name": "Borussia M\u00f6nchengladbach"
   },
   {
     "player_id": 19204,
@@ -408,16 +478,6 @@
     "last_goal": "2026-09-19 13:30:00+00:00",
     "goals_120d": 2,
     "team_name": "Werder Bremen"
-  },
-  {
-    "player_id": 627,
-    "player_name": "F. Rieder",
-    "team_slug": "augsburg",
-    "goals": 8,
-    "matches_scored": 7,
-    "last_goal": "2026-10-17 13:30:00+00:00",
-    "goals_120d": 2,
-    "team_name": "FC Augsburg"
   },
   {
     "player_id": 19807,
@@ -600,16 +660,6 @@
     "team_name": "Borussia M\u00f6nchengladbach"
   },
   {
-    "player_id": 23615,
-    "player_name": "E. Dink\u00e7i",
-    "team_slug": "bremen",
-    "goals": 3,
-    "matches_scored": 3,
-    "last_goal": "2026-10-31 14:30:00+00:00",
-    "goals_120d": 2,
-    "team_name": "Werder Bremen"
-  },
-  {
     "player_id": 24990,
     "player_name": "M. Mittelst\u00e4dt",
     "team_slug": "stuttgart",
@@ -648,16 +698,6 @@
     "last_goal": "2026-10-17 13:30:00+00:00",
     "goals_120d": 2,
     "team_name": "SV Elversberg"
-  },
-  {
-    "player_id": 24968,
-    "player_name": "S. Marino",
-    "team_slug": "paderborn",
-    "goals": 2,
-    "matches_scored": 2,
-    "last_goal": "2026-10-17 13:30:00+00:00",
-    "goals_120d": 2,
-    "team_name": "Paderborn"
   },
   {
     "player_id": 22903,
@@ -720,16 +760,6 @@
     "team_name": "RB Leipzig"
   },
   {
-    "player_id": 19677,
-    "player_name": "E. Fern\u00e1ndez",
-    "team_slug": "leverkusen",
-    "goals": 2,
-    "matches_scored": 2,
-    "last_goal": "2026-11-21 14:30:00+00:00",
-    "goals_120d": 2,
-    "team_name": "Bayer Leverkusen"
-  },
-  {
     "player_id": 28268,
     "player_name": "A. Moreira",
     "team_slug": "leverkusen",
@@ -738,6 +768,36 @@
     "last_goal": "2026-11-21 14:30:00+00:00",
     "goals_120d": 2,
     "team_name": "Bayer Leverkusen"
+  },
+  {
+    "player_id": 24981,
+    "player_name": "A. Aouchiche",
+    "team_slug": "schalke",
+    "goals": 2,
+    "matches_scored": 2,
+    "last_goal": "2026-11-28 14:30:00+00:00",
+    "goals_120d": 2,
+    "team_name": "Schalke 04"
+  },
+  {
+    "player_id": 22667,
+    "player_name": "M. Aebischer",
+    "team_slug": "union",
+    "goals": 2,
+    "matches_scored": 2,
+    "last_goal": "2026-11-28 14:30:00+00:00",
+    "goals_120d": 2,
+    "team_name": "Union Berlin"
+  },
+  {
+    "player_id": 28272,
+    "player_name": "J. Bah",
+    "team_slug": "augsburg",
+    "goals": 2,
+    "matches_scored": 2,
+    "last_goal": "2026-11-29 16:30:00+00:00",
+    "goals_120d": 2,
+    "team_name": "FC Augsburg"
   },
   {
     "player_id": 18327,
@@ -790,16 +850,6 @@
     "team_name": "Bayer Leverkusen"
   },
   {
-    "player_id": 18355,
-    "player_name": "G. Pr\u00f6mel",
-    "team_slug": "stuttgart",
-    "goals": 24,
-    "matches_scored": 23,
-    "last_goal": "2026-09-04 18:30:00+00:00",
-    "goals_120d": 1,
-    "team_name": "VfB Stuttgart"
-  },
-  {
     "player_id": 15977,
     "player_name": "J. Kimmich",
     "team_slug": "bayern",
@@ -818,6 +868,16 @@
     "last_goal": "2026-10-31 14:30:00+00:00",
     "goals_120d": 1,
     "team_name": "VfB Stuttgart"
+  },
+  {
+    "player_id": 18704,
+    "player_name": "A. Knauff",
+    "team_slug": "frankfurt",
+    "goals": 19,
+    "matches_scored": 17,
+    "last_goal": "2026-11-28 17:30:00+00:00",
+    "goals_120d": 1,
+    "team_name": "Eintracht Frankfurt"
   },
   {
     "player_id": 18640,
@@ -1020,6 +1080,16 @@
     "team_name": "Schalke 04"
   },
   {
+    "player_id": 24242,
+    "player_name": "K. Diks",
+    "team_slug": "gladbach",
+    "goals": 5,
+    "matches_scored": 5,
+    "last_goal": "2026-11-27 19:30:00+00:00",
+    "goals_120d": 1,
+    "team_name": "Borussia M\u00f6nchengladbach"
+  },
+  {
     "player_id": 20035,
     "player_name": "E. Martel",
     "team_slug": "mainz",
@@ -1068,6 +1138,16 @@
     "last_goal": "2026-10-25 14:30:00+00:00",
     "goals_120d": 1,
     "team_name": "TSG Hoffenheim"
+  },
+  {
+    "player_id": 15612,
+    "player_name": "M. Wolf ",
+    "team_slug": "augsburg",
+    "goals": 3,
+    "matches_scored": 3,
+    "last_goal": "2026-11-29 16:30:00+00:00",
+    "goals_120d": 1,
+    "team_name": "FC Augsburg"
   },
   {
     "player_id": 24991,
@@ -1140,14 +1220,14 @@
     "team_name": "Werder Bremen"
   },
   {
-    "player_id": 27266,
-    "player_name": "David Mokwa Ntusu",
-    "team_slug": "elversberg",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2026-08-29 13:30:00+00:00",
+    "player_id": 19020,
+    "player_name": "Y. Keitel",
+    "team_slug": "augsburg",
+    "goals": 2,
+    "matches_scored": 2,
+    "last_goal": "2026-11-29 16:30:00+00:00",
     "goals_120d": 1,
-    "team_name": "SV Elversberg"
+    "team_name": "FC Augsburg"
   },
   {
     "player_id": 27262,
@@ -1158,6 +1238,16 @@
     "last_goal": "2026-08-29 13:30:00+00:00",
     "goals_120d": 1,
     "team_name": "Union Berlin"
+  },
+  {
+    "player_id": 27266,
+    "player_name": "David Mokwa Ntusu",
+    "team_slug": "elversberg",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2026-08-29 13:30:00+00:00",
+    "goals_120d": 1,
+    "team_name": "SV Elversberg"
   },
   {
     "player_id": 27282,
@@ -1180,16 +1270,6 @@
     "team_name": "Werder Bremen"
   },
   {
-    "player_id": 24172,
-    "player_name": "L. Avdullahu",
-    "team_slug": "hoffenheim",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2026-09-05 13:30:00+00:00",
-    "goals_120d": 1,
-    "team_name": "TSG Hoffenheim"
-  },
-  {
     "player_id": 18946,
     "player_name": "Facundo Medina",
     "team_slug": "leverkusen",
@@ -1200,6 +1280,16 @@
     "team_name": "Bayer Leverkusen"
   },
   {
+    "player_id": 24172,
+    "player_name": "L. Avdullahu",
+    "team_slug": "hoffenheim",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2026-09-05 13:30:00+00:00",
+    "goals_120d": 1,
+    "team_name": "TSG Hoffenheim"
+  },
+  {
     "player_id": 24256,
     "player_name": "D. Mokwa",
     "team_slug": "elversberg",
@@ -1208,16 +1298,6 @@
     "last_goal": "2026-09-05 13:30:00+00:00",
     "goals_120d": 1,
     "team_name": "SV Elversberg"
-  },
-  {
-    "player_id": 24981,
-    "player_name": "A. Aouchiche",
-    "team_slug": "schalke",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2026-09-11 18:30:00+00:00",
-    "goals_120d": 1,
-    "team_name": "Schalke 04"
   },
   {
     "player_id": 22697,
@@ -1300,8 +1380,8 @@
     "team_name": "SC Freiburg"
   },
   {
-    "player_id": 23643,
-    "player_name": "Frederik Schmahl",
+    "player_id": 17792,
+    "player_name": "Maximilian Rohr",
     "team_slug": "elversberg",
     "goals": 1,
     "matches_scored": 1,
@@ -1310,8 +1390,8 @@
     "team_name": "SV Elversberg"
   },
   {
-    "player_id": 17792,
-    "player_name": "Maximilian Rohr",
+    "player_id": 23643,
+    "player_name": "Frederik Schmahl",
     "team_slug": "elversberg",
     "goals": 1,
     "matches_scored": 1,
@@ -1450,24 +1530,54 @@
     "team_name": "1. FC K\u00f6ln"
   },
   {
-    "player_id": 22667,
-    "player_name": "M. Aebischer",
-    "team_slug": "union",
+    "player_id": 27242,
+    "player_name": "G. Vidovic",
+    "team_slug": "paderborn",
     "goals": 1,
     "matches_scored": 1,
-    "last_goal": "2026-11-21 14:30:00+00:00",
+    "last_goal": "2026-11-28 14:30:00+00:00",
     "goals_120d": 1,
-    "team_name": "Union Berlin"
+    "team_name": "Paderborn"
   },
   {
-    "player_id": 28272,
-    "player_name": "J. Bah",
-    "team_slug": "augsburg",
+    "player_id": 23561,
+    "player_name": "D. Zeitler",
+    "team_slug": "paderborn",
     "goals": 1,
     "matches_scored": 1,
-    "last_goal": "2026-11-22 14:30:00+00:00",
+    "last_goal": "2026-11-28 14:30:00+00:00",
     "goals_120d": 1,
-    "team_name": "FC Augsburg"
+    "team_name": "Paderborn"
+  },
+  {
+    "player_id": 19565,
+    "player_name": "Felix G\u00f6tze",
+    "team_slug": "paderborn",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2026-11-28 14:30:00+00:00",
+    "goals_120d": 1,
+    "team_name": "Paderborn"
+  },
+  {
+    "player_id": 23538,
+    "player_name": "Jano ter Horst",
+    "team_slug": "paderborn",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2026-11-28 14:30:00+00:00",
+    "goals_120d": 1,
+    "team_name": "Paderborn"
+  },
+  {
+    "player_id": 24178,
+    "player_name": "L. Jaquez",
+    "team_slug": "stuttgart",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2026-11-28 17:30:00+00:00",
+    "goals_120d": 1,
+    "team_name": "VfB Stuttgart"
   },
   {
     "player_id": 1478,
@@ -1558,16 +1668,6 @@
     "last_goal": "2026-04-19 15:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Bayern M\u00fcnchen"
-  },
-  {
-    "player_id": 18968,
-    "player_name": "M. B\u00fclter",
-    "team_slug": "koeln",
-    "goals": 32,
-    "matches_scored": 27,
-    "last_goal": "2026-05-10 15:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "1. FC K\u00f6ln"
   },
   {
     "player_id": 18716,
@@ -1928,16 +2028,6 @@
     "last_goal": "2023-05-21 17:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Borussia M\u00f6nchengladbach"
-  },
-  {
-    "player_id": 18704,
-    "player_name": "A. Knauff",
-    "team_slug": "frankfurt",
-    "goals": 18,
-    "matches_scored": 16,
-    "last_goal": "2026-02-14 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Eintracht Frankfurt"
   },
   {
     "player_id": 22976,
@@ -2700,16 +2790,6 @@
     "team_name": "Eintracht Frankfurt"
   },
   {
-    "player_id": 17850,
-    "player_name": "Silas Wamangituka",
-    "team_slug": "stuttgart",
-    "goals": 10,
-    "matches_scored": 6,
-    "last_goal": "2023-08-19 13:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "VfB Stuttgart"
-  },
-  {
     "player_id": 14997,
     "player_name": "S. Michel",
     "team_slug": "augsburg",
@@ -2718,6 +2798,16 @@
     "last_goal": "2023-08-19 13:30:00+00:00",
     "goals_120d": 0,
     "team_name": "FC Augsburg"
+  },
+  {
+    "player_id": 17850,
+    "player_name": "Silas Wamangituka",
+    "team_slug": "stuttgart",
+    "goals": 10,
+    "matches_scored": 6,
+    "last_goal": "2023-08-19 13:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "VfB Stuttgart"
   },
   {
     "player_id": 16260,
@@ -2968,16 +3058,6 @@
     "last_goal": "2026-03-21 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Werder Bremen"
-  },
-  {
-    "player_id": 20147,
-    "player_name": "F. Honorat",
-    "team_slug": "gladbach",
-    "goals": 9,
-    "matches_scored": 9,
-    "last_goal": "2026-04-04 13:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Borussia M\u00f6nchengladbach"
   },
   {
     "player_id": 20094,
@@ -4100,16 +4180,6 @@
     "team_name": "VfL Wolfsburg"
   },
   {
-    "player_id": 18204,
-    "player_name": "Erling Haarland",
-    "team_slug": "dortmund",
-    "goals": 5,
-    "matches_scored": 2,
-    "last_goal": "2020-11-21 19:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Borussia Dortmund"
-  },
-  {
     "player_id": 18088,
     "player_name": "Cunha",
     "team_slug": "hertha",
@@ -4118,6 +4188,16 @@
     "last_goal": "2020-11-21 19:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Hertha BSC"
+  },
+  {
+    "player_id": 18204,
+    "player_name": "Erling Haarland",
+    "team_slug": "dortmund",
+    "goals": 5,
+    "matches_scored": 2,
+    "last_goal": "2020-11-21 19:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Borussia Dortmund"
   },
   {
     "player_id": 891,
@@ -5360,8 +5440,8 @@
     "team_name": "TSG Hoffenheim"
   },
   {
-    "player_id": 18477,
-    "player_name": "F. Agu",
+    "player_id": 11228,
+    "player_name": "Marvin Ducksch",
     "team_slug": "bremen",
     "goals": 4,
     "matches_scored": 4,
@@ -5370,8 +5450,8 @@
     "team_name": "Werder Bremen"
   },
   {
-    "player_id": 11228,
-    "player_name": "Marvin Ducksch",
+    "player_id": 18477,
+    "player_name": "F. Agu",
     "team_slug": "bremen",
     "goals": 4,
     "matches_scored": 4,
@@ -5510,16 +5590,6 @@
     "team_name": "Mainz 05"
   },
   {
-    "player_id": 24242,
-    "player_name": "K. Diks",
-    "team_slug": "gladbach",
-    "goals": 4,
-    "matches_scored": 4,
-    "last_goal": "2026-02-28 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Borussia M\u00f6nchengladbach"
-  },
-  {
     "player_id": 19310,
     "player_name": "T. Rothe",
     "team_slug": "union",
@@ -5550,16 +5620,6 @@
     "team_name": "Union Berlin"
   },
   {
-    "player_id": 24312,
-    "player_name": "Nikolas Nartey",
-    "team_slug": "stuttgart",
-    "goals": 4,
-    "matches_scored": 4,
-    "last_goal": "2026-05-16 13:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "VfB Stuttgart"
-  },
-  {
     "player_id": 2698,
     "player_name": "A. Ouedraogo ",
     "team_slug": "leipzig",
@@ -5568,6 +5628,16 @@
     "last_goal": "2026-05-16 13:30:00+00:00",
     "goals_120d": 0,
     "team_name": "RB Leipzig"
+  },
+  {
+    "player_id": 24312,
+    "player_name": "Nikolas Nartey",
+    "team_slug": "stuttgart",
+    "goals": 4,
+    "matches_scored": 4,
+    "last_goal": "2026-05-16 13:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "VfB Stuttgart"
   },
   {
     "player_id": 14471,
@@ -5840,16 +5910,6 @@
     "team_name": "FC Augsburg"
   },
   {
-    "player_id": 15215,
-    "player_name": "Sabitzer",
-    "team_slug": "leipzig",
-    "goals": 3,
-    "matches_scored": 3,
-    "last_goal": "2020-11-07 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "RB Leipzig"
-  },
-  {
     "player_id": 15596,
     "player_name": "Uth",
     "team_slug": "schalke",
@@ -5858,6 +5918,16 @@
     "last_goal": "2020-11-07 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Schalke 04"
+  },
+  {
+    "player_id": 15215,
+    "player_name": "Sabitzer",
+    "team_slug": "leipzig",
+    "goals": 3,
+    "matches_scored": 3,
+    "last_goal": "2020-11-07 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "RB Leipzig"
   },
   {
     "player_id": 2272,
@@ -5890,16 +5960,6 @@
     "team_name": "VfB Stuttgart"
   },
   {
-    "player_id": 9245,
-    "player_name": "Caligiuri",
-    "team_slug": "augsburg",
-    "goals": 3,
-    "matches_scored": 3,
-    "last_goal": "2020-11-21 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "FC Augsburg"
-  },
-  {
     "player_id": 14531,
     "player_name": "Gonzalez",
     "team_slug": "stuttgart",
@@ -5908,6 +5968,16 @@
     "last_goal": "2020-11-21 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "VfB Stuttgart"
+  },
+  {
+    "player_id": 9245,
+    "player_name": "Caligiuri",
+    "team_slug": "augsburg",
+    "goals": 3,
+    "matches_scored": 3,
+    "last_goal": "2020-11-21 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "FC Augsburg"
   },
   {
     "player_id": 1395,
@@ -6190,16 +6260,6 @@
     "team_name": "Eintracht Frankfurt"
   },
   {
-    "player_id": 17241,
-    "player_name": "Alexander Hack",
-    "team_slug": "mainz",
-    "goals": 3,
-    "matches_scored": 3,
-    "last_goal": "2022-02-12 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Mainz 05"
-  },
-  {
     "player_id": 15722,
     "player_name": "Alfred Finnbogason",
     "team_slug": "augsburg",
@@ -6208,6 +6268,16 @@
     "last_goal": "2022-02-12 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "FC Augsburg"
+  },
+  {
+    "player_id": 17241,
+    "player_name": "Alexander Hack",
+    "team_slug": "mainz",
+    "goals": 3,
+    "matches_scored": 3,
+    "last_goal": "2022-02-12 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Mainz 05"
   },
   {
     "player_id": 14499,
@@ -7220,16 +7290,6 @@
     "team_name": "Eintracht Frankfurt"
   },
   {
-    "player_id": 16174,
-    "player_name": "Steven Zuber",
-    "team_slug": "hoffenheim",
-    "goals": 2,
-    "matches_scored": 2,
-    "last_goal": "2020-06-06 13:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "TSG Hoffenheim"
-  },
-  {
     "player_id": 17449,
     "player_name": "Niakhate,M.",
     "team_slug": "mainz",
@@ -7238,6 +7298,16 @@
     "last_goal": "2020-06-06 13:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Mainz 05"
+  },
+  {
+    "player_id": 16174,
+    "player_name": "Steven Zuber",
+    "team_slug": "hoffenheim",
+    "goals": 2,
+    "matches_scored": 2,
+    "last_goal": "2020-06-06 13:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "TSG Hoffenheim"
   },
   {
     "player_id": 17767,
@@ -7290,16 +7360,6 @@
     "team_name": "Schalke 04"
   },
   {
-    "player_id": 9064,
-    "player_name": "Sven Michel",
-    "team_slug": "paderborn",
-    "goals": 2,
-    "matches_scored": 2,
-    "last_goal": "2020-06-20 13:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Paderborn"
-  },
-  {
     "player_id": 7124,
     "player_name": "Victor",
     "team_slug": "wolfsburg",
@@ -7308,6 +7368,16 @@
     "last_goal": "2020-06-20 13:30:00+00:00",
     "goals_120d": 0,
     "team_name": "VfL Wolfsburg"
+  },
+  {
+    "player_id": 9064,
+    "player_name": "Sven Michel",
+    "team_slug": "paderborn",
+    "goals": 2,
+    "matches_scored": 2,
+    "last_goal": "2020-06-20 13:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Paderborn"
   },
   {
     "player_id": 11319,
@@ -7390,16 +7460,6 @@
     "team_name": "Borussia M\u00f6nchengladbach"
   },
   {
-    "player_id": 14994,
-    "player_name": "Reyna",
-    "team_slug": "dortmund",
-    "goals": 2,
-    "matches_scored": 2,
-    "last_goal": "2020-12-05 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Borussia Dortmund"
-  },
-  {
     "player_id": 15806,
     "player_name": "Duda",
     "team_slug": "koeln",
@@ -7408,6 +7468,16 @@
     "last_goal": "2020-12-05 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "1. FC K\u00f6ln"
+  },
+  {
+    "player_id": 14994,
+    "player_name": "Reyna",
+    "team_slug": "dortmund",
+    "goals": 2,
+    "matches_scored": 2,
+    "last_goal": "2020-12-05 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Borussia Dortmund"
   },
   {
     "player_id": 18263,
@@ -8240,16 +8310,6 @@
     "team_name": "Darmstadt 98"
   },
   {
-    "player_id": 21288,
-    "player_name": "Downs",
-    "team_slug": "koeln",
-    "goals": 2,
-    "matches_scored": 2,
-    "last_goal": "2024-05-11 13:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "1. FC K\u00f6ln"
-  },
-  {
     "player_id": 19617,
     "player_name": "\u00c9. Dina Ebimbe",
     "team_slug": "frankfurt",
@@ -8258,6 +8318,16 @@
     "last_goal": "2024-05-11 13:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Eintracht Frankfurt"
+  },
+  {
+    "player_id": 21288,
+    "player_name": "Downs",
+    "team_slug": "koeln",
+    "goals": 2,
+    "matches_scored": 2,
+    "last_goal": "2024-05-11 13:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "1. FC K\u00f6ln"
   },
   {
     "player_id": 21261,
@@ -8430,16 +8500,6 @@
     "team_name": "Bayer Leverkusen"
   },
   {
-    "player_id": 16056,
-    "player_name": "Jeffrey Gouweleeuw",
-    "team_slug": "augsburg",
-    "goals": 2,
-    "matches_scored": 2,
-    "last_goal": "2025-03-08 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "FC Augsburg"
-  },
-  {
     "player_id": 23213,
     "player_name": "I. Sissoko",
     "team_slug": "bochum",
@@ -8448,6 +8508,16 @@
     "last_goal": "2025-03-08 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "VfL Bochum"
+  },
+  {
+    "player_id": 16056,
+    "player_name": "Jeffrey Gouweleeuw",
+    "team_slug": "augsburg",
+    "goals": 2,
+    "matches_scored": 2,
+    "last_goal": "2025-03-08 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "FC Augsburg"
   },
   {
     "player_id": 23217,
@@ -8538,16 +8608,6 @@
     "last_goal": "2025-05-11 17:30:00+00:00",
     "goals_120d": 0,
     "team_name": "VfB Stuttgart"
-  },
-  {
-    "player_id": 15612,
-    "player_name": "M. Wolf ",
-    "team_slug": "augsburg",
-    "goals": 2,
-    "matches_scored": 2,
-    "last_goal": "2025-08-23 13:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "FC Augsburg"
   },
   {
     "player_id": 23227,
@@ -8770,8 +8830,8 @@
     "team_name": "RB Leipzig"
   },
   {
-    "player_id": 17308,
-    "player_name": "Christian Eriksen",
+    "player_id": 23011,
+    "player_name": "J. M\u00e6hle",
     "team_slug": "wolfsburg",
     "goals": 2,
     "matches_scored": 2,
@@ -8780,8 +8840,8 @@
     "team_name": "VfL Wolfsburg"
   },
   {
-    "player_id": 23011,
-    "player_name": "J. M\u00e6hle",
+    "player_id": 17308,
+    "player_name": "Christian Eriksen",
     "team_slug": "wolfsburg",
     "goals": 2,
     "matches_scored": 2,
@@ -9180,14 +9240,14 @@
     "team_name": "Bayern M\u00fcnchen"
   },
   {
-    "player_id": 17907,
-    "player_name": "Antiwi-Adjej",
-    "team_slug": "paderborn",
+    "player_id": 902,
+    "player_name": "Subotic",
+    "team_slug": "union",
     "goals": 1,
     "matches_scored": 1,
     "last_goal": "2020-01-25 14:30:00+00:00",
     "goals_120d": 0,
-    "team_name": "Paderborn"
+    "team_name": "Union Berlin"
   },
   {
     "player_id": 13276,
@@ -9200,14 +9260,14 @@
     "team_name": "Eintracht Frankfurt"
   },
   {
-    "player_id": 902,
-    "player_name": "Subotic",
-    "team_slug": "union",
+    "player_id": 17907,
+    "player_name": "Antiwi-Adjej",
+    "team_slug": "paderborn",
     "goals": 1,
     "matches_scored": 1,
     "last_goal": "2020-01-25 14:30:00+00:00",
     "goals_120d": 0,
-    "team_name": "Union Berlin"
+    "team_name": "Paderborn"
   },
   {
     "player_id": 11759,
@@ -9260,16 +9320,6 @@
     "team_name": "Fortuna D\u00fcsseldorf"
   },
   {
-    "player_id": 14307,
-    "player_name": "Mats Hummels",
-    "team_slug": "dortmund",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2020-02-08 17:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Borussia Dortmund"
-  },
-  {
     "player_id": 17934,
     "player_name": "Bailley",
     "team_slug": "leverkusen",
@@ -9278,6 +9328,16 @@
     "last_goal": "2020-02-08 17:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Bayer Leverkusen"
+  },
+  {
+    "player_id": 14307,
+    "player_name": "Mats Hummels",
+    "team_slug": "dortmund",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2020-02-08 17:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Borussia Dortmund"
   },
   {
     "player_id": 404,
@@ -9290,16 +9350,6 @@
     "team_name": "Borussia Dortmund"
   },
   {
-    "player_id": 17943,
-    "player_name": "Haberer, J",
-    "team_slug": "freiburg",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2020-02-15 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "SC Freiburg"
-  },
-  {
     "player_id": 1379,
     "player_name": "Bellarabi",
     "team_slug": "leverkusen",
@@ -9308,6 +9358,16 @@
     "last_goal": "2020-02-15 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Bayer Leverkusen"
+  },
+  {
+    "player_id": 17943,
+    "player_name": "Haberer, J",
+    "team_slug": "freiburg",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2020-02-15 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "SC Freiburg"
   },
   {
     "player_id": 17948,
@@ -9380,16 +9440,6 @@
     "team_name": "Hertha BSC"
   },
   {
-    "player_id": 1547,
-    "player_name": "H\u00fcnemeier",
-    "team_slug": "paderborn",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2020-05-31 16:00:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Paderborn"
-  },
-  {
     "player_id": 1441,
     "player_name": "Schmelzer",
     "team_slug": "dortmund",
@@ -9400,12 +9450,12 @@
     "team_name": "Borussia Dortmund"
   },
   {
-    "player_id": 2875,
-    "player_name": "Strohdiek",
+    "player_id": 1547,
+    "player_name": "H\u00fcnemeier",
     "team_slug": "paderborn",
     "goals": 1,
     "matches_scored": 1,
-    "last_goal": "2020-06-06 13:30:00+00:00",
+    "last_goal": "2020-05-31 16:00:00+00:00",
     "goals_120d": 0,
     "team_name": "Paderborn"
   },
@@ -9418,6 +9468,16 @@
     "last_goal": "2020-06-06 13:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Bayer Leverkusen"
+  },
+  {
+    "player_id": 2875,
+    "player_name": "Strohdiek",
+    "team_slug": "paderborn",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2020-06-06 13:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Paderborn"
   },
   {
     "player_id": 15681,
@@ -9460,8 +9520,8 @@
     "team_name": "Fortuna D\u00fcsseldorf"
   },
   {
-    "player_id": 18067,
-    "player_name": "Edimilson Fernandes",
+    "player_id": 16960,
+    "player_name": "Boetius",
     "team_slug": "mainz",
     "goals": 1,
     "matches_scored": 1,
@@ -9470,8 +9530,8 @@
     "team_name": "Mainz 05"
   },
   {
-    "player_id": 16960,
-    "player_name": "Boetius",
+    "player_id": 18067,
+    "player_name": "Edimilson Fernandes",
     "team_slug": "mainz",
     "goals": 1,
     "matches_scored": 1,
@@ -9540,16 +9600,6 @@
     "team_name": "Hertha BSC"
   },
   {
-    "player_id": 15632,
-    "player_name": "Soukou",
-    "team_slug": "bielefeld",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2020-09-19 13:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Arminia Bielefeld"
-  },
-  {
     "player_id": 18087,
     "player_name": "Sallai",
     "team_slug": "freiburg",
@@ -9558,6 +9608,16 @@
     "last_goal": "2020-09-19 13:30:00+00:00",
     "goals_120d": 0,
     "team_name": "SC Freiburg"
+  },
+  {
+    "player_id": 15632,
+    "player_name": "Soukou",
+    "team_slug": "bielefeld",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2020-09-19 13:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Arminia Bielefeld"
   },
   {
     "player_id": 18090,
@@ -9790,16 +9850,6 @@
     "team_name": "Union Berlin"
   },
   {
-    "player_id": 11345,
-    "player_name": "Abraham",
-    "team_slug": "frankfurt",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2020-11-07 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Eintracht Frankfurt"
-  },
-  {
     "player_id": 1204,
     "player_name": "Endo",
     "team_slug": "union",
@@ -9808,6 +9858,16 @@
     "last_goal": "2020-11-07 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Union Berlin"
+  },
+  {
+    "player_id": 11345,
+    "player_name": "Abraham",
+    "team_slug": "frankfurt",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2020-11-07 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Eintracht Frankfurt"
   },
   {
     "player_id": 17302,
@@ -9940,18 +10000,38 @@
     "team_name": "Mainz 05"
   },
   {
-    "player_id": 16198,
-    "player_name": "Prietl",
-    "team_slug": "bielefeld",
+    "player_id": 12749,
+    "player_name": "Arnold",
+    "team_slug": "wolfsburg",
     "goals": 1,
     "matches_scored": 1,
     "last_goal": "2020-12-05 14:30:00+00:00",
     "goals_120d": 0,
-    "team_name": "Arminia Bielefeld"
+    "team_name": "VfL Wolfsburg"
   },
   {
-    "player_id": 18268,
-    "player_name": "Doan",
+    "player_id": 18267,
+    "player_name": "Thielmann",
+    "team_slug": "koeln",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2020-12-05 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "1. FC K\u00f6ln"
+  },
+  {
+    "player_id": 18269,
+    "player_name": "Plea",
+    "team_slug": "gladbach",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2020-12-05 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Borussia M\u00f6nchengladbach"
+  },
+  {
+    "player_id": 16198,
+    "player_name": "Prietl",
     "team_slug": "bielefeld",
     "goals": 1,
     "matches_scored": 1,
@@ -9970,34 +10050,14 @@
     "team_name": "Mainz 05"
   },
   {
-    "player_id": 18269,
-    "player_name": "Plea",
-    "team_slug": "gladbach",
+    "player_id": 18268,
+    "player_name": "Doan",
+    "team_slug": "bielefeld",
     "goals": 1,
     "matches_scored": 1,
     "last_goal": "2020-12-05 14:30:00+00:00",
     "goals_120d": 0,
-    "team_name": "Borussia M\u00f6nchengladbach"
-  },
-  {
-    "player_id": 18267,
-    "player_name": "Thielmann",
-    "team_slug": "koeln",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2020-12-05 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "1. FC K\u00f6ln"
-  },
-  {
-    "player_id": 12749,
-    "player_name": "Arnold",
-    "team_slug": "wolfsburg",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2020-12-05 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "VfL Wolfsburg"
+    "team_name": "Arminia Bielefeld"
   },
   {
     "player_id": 18270,
@@ -10060,16 +10120,6 @@
     "team_name": "Borussia Dortmund"
   },
   {
-    "player_id": 18328,
-    "player_name": "R. Sessegnon",
-    "team_slug": "hoffenheim",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2020-12-19 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "TSG Hoffenheim"
-  },
-  {
     "player_id": 18329,
     "player_name": "S. Ilsanker",
     "team_slug": "frankfurt",
@@ -10078,6 +10128,16 @@
     "last_goal": "2020-12-19 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Eintracht Frankfurt"
+  },
+  {
+    "player_id": 18328,
+    "player_name": "R. Sessegnon",
+    "team_slug": "hoffenheim",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2020-12-19 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "TSG Hoffenheim"
   },
   {
     "player_id": 18408,
@@ -10180,16 +10240,6 @@
     "team_name": "1. FC K\u00f6ln"
   },
   {
-    "player_id": 18518,
-    "player_name": "J. Woo-Yeong",
-    "team_slug": "freiburg",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2021-01-23 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "SC Freiburg"
-  },
-  {
     "player_id": 18510,
     "player_name": "T. Adams",
     "team_slug": "leipzig",
@@ -10198,6 +10248,16 @@
     "last_goal": "2021-01-23 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "RB Leipzig"
+  },
+  {
+    "player_id": 18518,
+    "player_name": "J. Woo-Yeong",
+    "team_slug": "freiburg",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2021-01-23 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "SC Freiburg"
   },
   {
     "player_id": 18522,
@@ -10270,8 +10330,18 @@
     "team_name": "Bayer Leverkusen"
   },
   {
-    "player_id": 18607,
-    "player_name": "Michel Vlap",
+    "player_id": 17401,
+    "player_name": "Davies, A.",
+    "team_slug": "bayern",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2021-02-15 19:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Bayern M\u00fcnchen"
+  },
+  {
+    "player_id": 18609,
+    "player_name": "C.Gebauer",
     "team_slug": "bielefeld",
     "goals": 1,
     "matches_scored": 1,
@@ -10290,24 +10360,14 @@
     "team_name": "Arminia Bielefeld"
   },
   {
-    "player_id": 18609,
-    "player_name": "C.Gebauer",
+    "player_id": 18607,
+    "player_name": "Michel Vlap",
     "team_slug": "bielefeld",
     "goals": 1,
     "matches_scored": 1,
     "last_goal": "2021-02-15 19:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Arminia Bielefeld"
-  },
-  {
-    "player_id": 17401,
-    "player_name": "Davies, A.",
-    "team_slug": "bayern",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2021-02-15 19:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Bayern M\u00fcnchen"
   },
   {
     "player_id": 18632,
@@ -10340,16 +10400,6 @@
     "team_name": "Arminia Bielefeld"
   },
   {
-    "player_id": 18671,
-    "player_name": "T. Chandler",
-    "team_slug": "frankfurt",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2021-03-20 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Eintracht Frankfurt"
-  },
-  {
     "player_id": 18568,
     "player_name": "I. Jakobs",
     "team_slug": "koeln",
@@ -10358,6 +10408,16 @@
     "last_goal": "2021-03-20 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "1. FC K\u00f6ln"
+  },
+  {
+    "player_id": 18671,
+    "player_name": "T. Chandler",
+    "team_slug": "frankfurt",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2021-03-20 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Eintracht Frankfurt"
   },
   {
     "player_id": 18678,
@@ -10430,8 +10490,8 @@
     "team_name": "Borussia M\u00f6nchengladbach"
   },
   {
-    "player_id": 18746,
-    "player_name": "Krzysztof Piatek",
+    "player_id": 18747,
+    "player_name": "N. Radonjic",
     "team_slug": "hertha",
     "goals": 1,
     "matches_scored": 1,
@@ -10440,8 +10500,8 @@
     "team_name": "Hertha BSC"
   },
   {
-    "player_id": 18747,
-    "player_name": "N. Radonjic",
+    "player_id": 18746,
+    "player_name": "Krzysztof Piatek",
     "team_slug": "hertha",
     "goals": 1,
     "matches_scored": 1,
@@ -10510,16 +10570,6 @@
     "team_name": "VfL Wolfsburg"
   },
   {
-    "player_id": 18786,
-    "player_name": "A. Toure",
-    "team_slug": "frankfurt",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2021-05-22 13:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Eintracht Frankfurt"
-  },
-  {
     "player_id": 8723,
     "player_name": "L. Bender",
     "team_slug": "leverkusen",
@@ -10528,6 +10578,16 @@
     "last_goal": "2021-05-22 13:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Bayer Leverkusen"
+  },
+  {
+    "player_id": 18786,
+    "player_name": "A. Toure",
+    "team_slug": "frankfurt",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2021-05-22 13:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Eintracht Frankfurt"
   },
   {
     "player_id": 17437,
@@ -10620,8 +10680,8 @@
     "team_name": "VfL Bochum"
   },
   {
-    "player_id": 19171,
-    "player_name": "Sosa, B.",
+    "player_id": 19170,
+    "player_name": "Ito, H.",
     "team_slug": "stuttgart",
     "goals": 1,
     "matches_scored": 1,
@@ -10630,8 +10690,8 @@
     "team_name": "VfB Stuttgart"
   },
   {
-    "player_id": 19170,
-    "player_name": "Ito, H.",
+    "player_id": 19171,
+    "player_name": "Sosa, B.",
     "team_slug": "stuttgart",
     "goals": 1,
     "matches_scored": 1,
@@ -10720,16 +10780,6 @@
     "team_name": "Hertha BSC"
   },
   {
-    "player_id": 19270,
-    "player_name": "D. Burgzorg",
-    "team_slug": "mainz",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2022-02-26 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Mainz 05"
-  },
-  {
     "player_id": 11439,
     "player_name": "Griesbeck",
     "team_slug": "fuerth",
@@ -10738,6 +10788,16 @@
     "last_goal": "2022-02-26 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Greuther F\u00fcrth"
+  },
+  {
+    "player_id": 19270,
+    "player_name": "D. Burgzorg",
+    "team_slug": "mainz",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2022-02-26 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Mainz 05"
   },
   {
     "player_id": 19272,
@@ -11250,16 +11310,6 @@
     "team_name": "VfL Wolfsburg"
   },
   {
-    "player_id": 20908,
-    "player_name": "Bernardo",
-    "team_slug": "bochum",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2023-12-02 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "VfL Bochum"
-  },
-  {
     "player_id": 18576,
     "player_name": "B. Gimber",
     "team_slug": "heidenheim",
@@ -11268,6 +11318,16 @@
     "last_goal": "2023-12-02 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Heidenheim"
+  },
+  {
+    "player_id": 20908,
+    "player_name": "Bernardo",
+    "team_slug": "bochum",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2023-12-02 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "VfL Bochum"
   },
   {
     "player_id": 20514,
@@ -11448,16 +11508,6 @@
     "last_goal": "2024-03-15 19:30:00+00:00",
     "goals_120d": 0,
     "team_name": "RB Leipzig"
-  },
-  {
-    "player_id": 19020,
-    "player_name": "Y. Keitel",
-    "team_slug": "freiburg",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2024-03-17 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "SC Freiburg"
   },
   {
     "player_id": 21357,
@@ -11860,14 +11910,14 @@
     "team_name": "Holstein Kiel"
   },
   {
-    "player_id": 23293,
-    "player_name": "Siebe Van der Heyden",
-    "team_slug": "stpauli",
+    "player_id": 23294,
+    "player_name": "Ermedin Demirovic",
+    "team_slug": "stuttgart",
     "goals": 1,
     "matches_scored": 1,
     "last_goal": "2025-03-08 14:30:00+00:00",
     "goals_120d": 0,
-    "team_name": "FC St. Pauli"
+    "team_name": "VfB Stuttgart"
   },
   {
     "player_id": 19018,
@@ -11880,14 +11930,14 @@
     "team_name": "Holstein Kiel"
   },
   {
-    "player_id": 23294,
-    "player_name": "Ermedin Demirovic",
-    "team_slug": "stuttgart",
+    "player_id": 23293,
+    "player_name": "Siebe Van der Heyden",
+    "team_slug": "stpauli",
     "goals": 1,
     "matches_scored": 1,
     "last_goal": "2025-03-08 14:30:00+00:00",
     "goals_120d": 0,
-    "team_name": "VfB Stuttgart"
+    "team_name": "FC St. Pauli"
   },
   {
     "player_id": 23292,
@@ -12000,16 +12050,6 @@
     "team_name": "SC Freiburg"
   },
   {
-    "player_id": 23391,
-    "player_name": "Pavel Kader\u00e1bek",
-    "team_slug": "hoffenheim",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2025-04-26 13:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "TSG Hoffenheim"
-  },
-  {
     "player_id": 23387,
     "player_name": "Emiliano Buend\u00eda",
     "team_slug": "leverkusen",
@@ -12020,14 +12060,24 @@
     "team_name": "Bayer Leverkusen"
   },
   {
-    "player_id": 23395,
-    "player_name": "Fabio Chiarodia",
-    "team_slug": "gladbach",
+    "player_id": 23391,
+    "player_name": "Pavel Kader\u00e1bek",
+    "team_slug": "hoffenheim",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2025-04-26 13:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "TSG Hoffenheim"
+  },
+  {
+    "player_id": 19607,
+    "player_name": "L. B\u00e9nes",
+    "team_slug": "union",
     "goals": 1,
     "matches_scored": 1,
     "last_goal": "2025-05-03 13:30:00+00:00",
     "goals_120d": 0,
-    "team_name": "Borussia M\u00f6nchengladbach"
+    "team_name": "Union Berlin"
   },
   {
     "player_id": 23396,
@@ -12040,14 +12090,14 @@
     "team_name": "RB Leipzig"
   },
   {
-    "player_id": 19607,
-    "player_name": "L. B\u00e9nes",
-    "team_slug": "union",
+    "player_id": 23395,
+    "player_name": "Fabio Chiarodia",
+    "team_slug": "gladbach",
     "goals": 1,
     "matches_scored": 1,
     "last_goal": "2025-05-03 13:30:00+00:00",
     "goals_120d": 0,
-    "team_name": "Union Berlin"
+    "team_name": "Borussia M\u00f6nchengladbach"
   },
   {
     "player_id": 17366,
@@ -12320,16 +12370,6 @@
     "team_name": "RB Leipzig"
   },
   {
-    "player_id": 194,
-    "player_name": "Karl",
-    "team_slug": "bayern",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2025-12-14 16:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "Bayern M\u00fcnchen"
-  },
-  {
     "player_id": 24360,
     "player_name": "K. Potulski",
     "team_slug": "mainz",
@@ -12338,6 +12378,16 @@
     "last_goal": "2025-12-14 16:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Mainz 05"
+  },
+  {
+    "player_id": 194,
+    "player_name": "Karl",
+    "team_slug": "bayern",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2025-12-14 16:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "Bayern M\u00fcnchen"
   },
   {
     "player_id": 23239,
@@ -12430,16 +12480,6 @@
     "team_name": "Mainz 05"
   },
   {
-    "player_id": 24174,
-    "player_name": "J. Sands",
-    "team_slug": "stpauli",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2026-01-17 14:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "FC St. Pauli"
-  },
-  {
     "player_id": 24758,
     "player_name": "Adrian Beck",
     "team_slug": "heidenheim",
@@ -12450,14 +12490,14 @@
     "team_name": "Heidenheim"
   },
   {
-    "player_id": 24802,
-    "player_name": "Aur\u00e8le Amenda",
-    "team_slug": "hoffenheim",
+    "player_id": 24174,
+    "player_name": "J. Sands",
+    "team_slug": "stpauli",
     "goals": 1,
     "matches_scored": 1,
-    "last_goal": "2026-01-24 14:30:00+00:00",
+    "last_goal": "2026-01-17 14:30:00+00:00",
     "goals_120d": 0,
-    "team_name": "TSG Hoffenheim"
+    "team_name": "FC St. Pauli"
   },
   {
     "player_id": 24801,
@@ -12468,6 +12508,16 @@
     "last_goal": "2026-01-24 14:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Bayer Leverkusen"
+  },
+  {
+    "player_id": 24802,
+    "player_name": "Aur\u00e8le Amenda",
+    "team_slug": "hoffenheim",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2026-01-24 14:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "TSG Hoffenheim"
   },
   {
     "player_id": 23575,
@@ -12650,16 +12700,6 @@
     "team_name": "TSG Hoffenheim"
   },
   {
-    "player_id": 23598,
-    "player_name": "D. Pejcinovic",
-    "team_slug": "wolfsburg",
-    "goals": 1,
-    "matches_scored": 1,
-    "last_goal": "2026-04-11 13:30:00+00:00",
-    "goals_120d": 0,
-    "team_name": "VfL Wolfsburg"
-  },
-  {
     "player_id": 22744,
     "player_name": "Andrich",
     "team_slug": "leverkusen",
@@ -12668,6 +12708,16 @@
     "last_goal": "2026-04-11 13:30:00+00:00",
     "goals_120d": 0,
     "team_name": "Bayer Leverkusen"
+  },
+  {
+    "player_id": 23598,
+    "player_name": "D. Pejcinovic",
+    "team_slug": "wolfsburg",
+    "goals": 1,
+    "matches_scored": 1,
+    "last_goal": "2026-04-11 13:30:00+00:00",
+    "goals_120d": 0,
+    "team_name": "VfL Wolfsburg"
   },
   {
     "player_id": 20009,
@@ -12720,8 +12770,8 @@
     "team_name": "Borussia Dortmund"
   },
   {
-    "player_id": 18342,
-    "player_name": "B. Jatta",
+    "player_id": 24629,
+    "player_name": "A. Balde",
     "team_slug": "hamburg",
     "goals": 1,
     "matches_scored": 1,
@@ -12730,8 +12780,8 @@
     "team_name": "Hamburger SV"
   },
   {
-    "player_id": 24629,
-    "player_name": "A. Balde",
+    "player_id": 18342,
+    "player_name": "B. Jatta",
     "team_slug": "hamburg",
     "goals": 1,
     "matches_scored": 1,
