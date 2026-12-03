@@ -45,5 +45,12 @@ next-env.d.ts
 
 # pipeline caches (artifacts are committed for the live site)
 data/raw/
+data/cache/
 data/models/
 *.joblib
+firebase-debug.log
+dataset/*.csv
+dataset/*.parquet
+data/processed/pro_multi_league_features.parquet
+data/processed/rich_features.csv
+data/processed/rich_features.parquet

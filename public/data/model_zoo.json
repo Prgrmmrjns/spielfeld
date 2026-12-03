@@ -1,0 +1,163 @@
+{
+  "generatedAt": "2026-12-03T20:11:06.500876+00:00",
+  "nTotalMatches": 15325,
+  "nBundesligaOOF": 1629,
+  "leagues": {
+    "esp.1": 2801,
+    "ita.1": 2790,
+    "eng.1": 2789,
+    "fra.1": 2445,
+    "ger.2": 2259,
+    "ger.1": 2241
+  },
+  "models": {
+    "ens": {
+      "log_loss": 0.9984,
+      "brier": 0.5957,
+      "accuracy": 0.5095
+    },
+    "lgb": {
+      "log_loss": 1.0016,
+      "brier": 0.5972,
+      "accuracy": 0.5138
+    },
+    "hgb": {
+      "log_loss": 0.9983,
+      "brier": 0.5957,
+      "accuracy": 0.5101
+    },
+    "lr": {
+      "log_loss": 1.0177,
+      "brier": 0.6029,
+      "accuracy": 0.5187
+    },
+    "pois": {
+      "log_loss": 1.007,
+      "brier": 0.6006,
+      "accuracy": 0.5193
+    },
+    "bookmaker": {
+      "n": 1629,
+      "log_loss": 0.9732,
+      "brier": 0.5782,
+      "accuracy": 0.5427
+    },
+    "pro_market_blend": {
+      "alpha_market": 0.925,
+      "log_loss": 0.9731,
+      "brier": 0.5782,
+      "accuracy": 0.5421
+    },
+    "walk_forward_meta_stack": {
+      "n": 1323,
+      "meta_log_loss": 0.9791,
+      "meta_accuracy": 0.5404,
+      "bookmaker_same_slice_ll": 0.9714,
+      "bookmaker_same_slice_acc": 0.5495
+    }
+  },
+  "perSeason": {
+    "2021": {
+      "n_train": 4163,
+      "n_test_bl": 306,
+      "ens_log_loss": 0.9898,
+      "ens_brier": 0.5899,
+      "ens_accuracy": 0.5065,
+      "lgb_log_loss": 0.9964,
+      "hgb_log_loss": 1.0001,
+      "lr_log_loss": 0.9948,
+      "pois_log_loss": 1.015,
+      "weights_lgb_hgb_lr": [
+        0.0,
+        0.525,
+        0.475
+      ],
+      "temp": 1.473
+    },
+    "2022": {
+      "n_train": 6295,
+      "n_test_bl": 306,
+      "ens_log_loss": 1.0077,
+      "ens_brier": 0.602,
+      "ens_accuracy": 0.5392,
+      "lgb_log_loss": 1.0125,
+      "hgb_log_loss": 1.0104,
+      "lr_log_loss": 1.022,
+      "pois_log_loss": 1.0242,
+      "weights_lgb_hgb_lr": [
+        0.048,
+        0.328,
+        0.624
+      ],
+      "temp": 1.208
+    },
+    "2023": {
+      "n_train": 8427,
+      "n_test_bl": 306,
+      "ens_log_loss": 0.9686,
+      "ens_brier": 0.5755,
+      "ens_accuracy": 0.5196,
+      "lgb_log_loss": 0.9606,
+      "hgb_log_loss": 0.9754,
+      "lr_log_loss": 0.9677,
+      "pois_log_loss": 0.9658,
+      "weights_lgb_hgb_lr": [
+        0.0,
+        0.772,
+        0.228
+      ],
+      "temp": 1.21
+    },
+    "2024": {
+      "n_train": 10485,
+      "n_test_bl": 306,
+      "ens_log_loss": 1.0276,
+      "ens_brier": 0.6136,
+      "ens_accuracy": 0.4967,
+      "lgb_log_loss": 1.0395,
+      "hgb_log_loss": 1.0328,
+      "lr_log_loss": 1.0812,
+      "pois_log_loss": 1.0513,
+      "weights_lgb_hgb_lr": [
+        0.742,
+        0.0,
+        0.258
+      ],
+      "temp": 1.053
+    },
+    "2025": {
+      "n_train": 12543,
+      "n_test_bl": 306,
+      "ens_log_loss": 1.0108,
+      "ens_brier": 0.6043,
+      "ens_accuracy": 0.4837,
+      "lgb_log_loss": 1.0071,
+      "hgb_log_loss": 0.9847,
+      "lr_log_loss": 1.0317,
+      "pois_log_loss": 0.9807,
+      "weights_lgb_hgb_lr": [
+        0.398,
+        0.0,
+        0.602
+      ],
+      "temp": 1.641
+    },
+    "2026": {
+      "n_train": 14601,
+      "n_test_bl": 99,
+      "ens_log_loss": 0.9606,
+      "ens_brier": 0.5754,
+      "ens_accuracy": 0.5152,
+      "lgb_log_loss": 0.9763,
+      "hgb_log_loss": 0.9606,
+      "lr_log_loss": 0.9896,
+      "pois_log_loss": 1.0005,
+      "weights_lgb_hgb_lr": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "temp": 0.928
+    }
+  }
+}

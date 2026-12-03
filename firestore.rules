@@ -1,0 +1,102 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file governs the Spielfeld Bundesliga
+// forecasting & XI Lab Cloud Firestore database.
+//
+// Security Posture:
+//   - All collections below store strictly public, non-PII sports
+//     analytics snapshots synced exclusively server-side by the
+//     Python ML pipeline via the Firebase Admin SDK (which bypasses
+//     Firestore Security Rules).
+//   - Public clients are granted read-only access (`get` and `list`)
+//     ONLY to the explicitly whitelisted top-level collections.
+//   - ALL client-side writes (`create`, `update`, `delete`) are
+//     unconditionally denied across the entire database.
+//   - All other collections and any nested subcollections are
+//     denied by default.
+//
+// Collection: artifacts
+// Document ID: {docId} — one of:
+//   'forecasts', 'metrics', 'xi_lab', 'model_zoo',
+//   'player_impact', 'track_record', 'ablation', 'shap_importance'
+// Access: Public read (`get`, `list`), server-only write (Admin SDK)
+// Fields:
+//   - Public JSON snapshot payloads (metrics, match arrays, SHAP
+//     importances, player impacts, Best-XI lab data, timestamps).
+//   - Contains NO PII or user-private data.
+//
+// Collection: fixtures
+// Document ID: {matchId} (e.g., match_uid string)
+// Access: Public read (`get`, `list`), server-only write (Admin SDK)
+// Fields:
+//   - match_uid: string (required) - unique match identifier
+//   - ol_match_id: int | null (optional) - OpenLigaDB match ID
+//   - season_year: int (required) - Bundesliga season year
+//   - matchday: int | null (optional) - matchday number (1-34)
+//   - kickoff: string | timestamp (required) - kickoff time
+//   - home_slug / away_slug: string (required) - canonical team slugs
+//   - home_display / away_display: string (required) - display names
+//   - p_home / p_draw / p_away: number (required) - probabilities [0, 1]
+//   - pick: string (required) - predicted outcome
+//   - drivers: list<map> (optional) - top feature drivers
+//   - best_xi / lineup summary: map (optional) - Best-XI summary
+//   - is_current_matchday: bool (optional) - current matchday flag
+//   - Contains NO PII or user-private data.
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Explicitly documents intentional public read-only access for
+    // non-PII Bundesliga forecasting & analytics collections.
+    function isPublicReadAllowed() {
+      return true;
+    }
+
+    // Explicitly denies all client-side mutations. Data is synced
+    // exclusively server-side via the Firebase Admin SDK.
+    function isClientWriteAllowed() {
+      return false;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // Read-only JSON artifact snapshots synced server-side:
+    // forecasts, metrics, xi_lab, model_zoo, player_impact,
+    // track_record, ablation, shap_importance.
+    // Single-segment match ensures nested subcollections remain denied.
+    match /artifacts/{docId} {
+      allow read: if isPublicReadAllowed();
+      allow create, update, delete: if isClientWriteAllowed();
+    }
+
+    // Read-only upcoming Bundesliga matchday forecasts & Best-XI summaries
+    // synced server-side.
+    // Single-segment match ensures nested subcollections remain denied.
+    match /fixtures/{matchId} {
+      allow read: if isPublicReadAllowed();
+      allow create, update, delete: if isClientWriteAllowed();
+    }
+
+    // ===============================================================
+    // Default Deny-All Fallback
+    // ===============================================================
+
+    // Deny read and write access to every other collection, document,
+    // and nested subcollection not explicitly matched above.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

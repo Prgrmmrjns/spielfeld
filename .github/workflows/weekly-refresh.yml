@@ -23,8 +23,42 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - name: Cache historical scraped match data
+        uses: actions/cache@v4
+        with:
+          path: |
+            data/raw/espn
+            data/raw/fd_multi
+            data/raw/weltfussball
+            data/cache/espn_multi
+          key: spielfeld-data-${{ github.run_id }}
+          restore-keys: |
+            spielfeld-data-
+
       - name: Install Python deps
         run: pip install -r requirements.txt
+
+      - name: Incremental weekly data & multi-league ensemble refresh
+        run: |
+          PYTHONPATH=. python -m pipeline.ingest.curate_dataset --seasons 2023 2024 2025 2026 --workers 2 --no-coaches
+          PYTHONPATH=. python -m pipeline.model.lineup_whatif --train
+          PYTHONPATH=. python -m pipeline.model.pro_ensemble
+          PYTHONPATH=. python -m pipeline.export.xi_lab_export
+          cp -f data/processed/pro_multi_league_features.parquet dataset/europe_6leagues_features.parquet || true
+
+      - name: Publish updated dataset version to Kaggle
+        if: ${{ env.KAGGLE_USERNAME != '' && env.KAGGLE_KEY != '' }}
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          pip install -q kaggle
+          kaggle datasets version -p dataset/ -m "Weekly Bundesliga matchday refresh" --dir-mode zip
+
+      - name: Sync to Google Cloud Firestore
+        env:
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+        run: PYTHONPATH=. python -m pipeline.export.firestore_sync
 
       - name: Run pipeline
         env:

@@ -1,0 +1,18 @@
+{
+  "title": "Spielfeld Bundesliga Matchday & Lineups Dataset",
+  "id": "jonaswolber/spielfeld-bundesliga-matchday-and-lineups-dataset",
+  "licenses": [
+    {
+      "name": "CC-BY-NC-4.0"
+    }
+  ],
+  "keywords": [
+    "football",
+    "soccer",
+    "bundesliga",
+    "sports-analytics",
+    "lineups",
+    "machine-learning"
+  ],
+  "description": "Open-source, multi-season Bundesliga matchday dataset containing full starting XIs, substitutions, exact minutes played, player positions, goals, assists, shots, yellow/red cards, head coaches, tactical formations, referees, 28 team boxscore stats per side, and bookmaker odds."
+}

@@ -1,0 +1,19 @@
+{
+  "curated_at": "2026-12-03T18:41:10.401514+00:00",
+  "seasons": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "counts": {
+    "matches": 1017,
+    "appearances": 40538,
+    "events": 18515,
+    "coaches": 1017
+  },
+  "coach_coverage_pct": 37.6,
+  "odds_coverage_pct": 100.0,
+  "unique_players": 1152,
+  "unique_coaches": 49
+}
