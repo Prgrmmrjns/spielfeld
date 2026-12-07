@@ -1,13 +1,13 @@
 # Feature findings
 
-Full model log loss: **1.0166**
+Full model log loss: **1.0173**
 
 | Group | Δ log loss if removed | Useful | Alone log loss |
 |---|---:|:---:|---:|
-| odds | 0.0111 | yes | 1.0049 |
-| form | 0.0046 | yes | 1.0421 |
-| rest_h2h | 0.0041 | yes | 1.0656 |
-| players | 0.0018 | yes | 1.0576 |
-| table | 0.0012 | yes | 1.0460 |
-| elo | 0.0006 | no | 1.0258 |
-| shots_xg | -0.0073 | no | 1.0530 |
+| odds | 0.0094 | yes | 1.0052 |
+| rest_h2h | 0.0033 | yes | 1.0645 |
+| form | 0.0024 | yes | 1.0415 |
+| players | 0.0010 | yes | 1.0572 |
+| elo | 0.0008 | no | 1.0259 |
+| table | 0.0006 | no | 1.0446 |
+| shots_xg | -0.0044 | no | 1.0528 |

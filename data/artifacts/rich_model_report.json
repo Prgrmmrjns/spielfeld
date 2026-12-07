@@ -1,89 +1,89 @@
 {
-  "n_matches_total": 1017,
-  "n_matches_finished": 1017,
+  "n_matches_total": 1026,
+  "n_matches_finished": 1026,
   "n_features": 166,
-  "n_players_tracked": 987,
-  "n_teammate_pairs": 13776,
-  "n_pvp_pairs": 214342,
+  "n_players_tracked": 988,
+  "n_teammate_pairs": 13807,
+  "n_pvp_pairs": 216358,
   "ablation": {
     "full_model": {
-      "n_oof": 711,
-      "log_loss": 1.089,
-      "brier": 0.647,
-      "accuracy": 0.4796,
+      "n_oof": 720,
+      "log_loss": 1.0731,
+      "brier": 0.6371,
+      "accuracy": 0.4903,
       "per_season": {
         "2024": {
           "n": 306,
-          "log_loss": 1.1406,
-          "brier": 0.6694,
-          "accuracy": 0.4542
+          "log_loss": 1.1331,
+          "brier": 0.6638,
+          "accuracy": 0.4641
         },
         "2025": {
           "n": 306,
-          "log_loss": 1.0553,
-          "brier": 0.6317,
-          "accuracy": 0.4837
+          "log_loss": 1.0359,
+          "brier": 0.6214,
+          "accuracy": 0.4935
         },
         "2026": {
-          "n": 99,
-          "log_loss": 1.0338,
-          "brier": 0.6248,
-          "accuracy": 0.5455
+          "n": 108,
+          "log_loss": 1.0088,
+          "brier": 0.6056,
+          "accuracy": 0.5556
         }
       },
       "bookmaker_log_loss": 0.9741,
       "bookmaker_accuracy": 0.5373,
-      "blend_alpha_market": 0.9,
-      "blend_log_loss": 0.973
+      "blend_alpha_market": 0.85,
+      "blend_log_loss": 0.9717
     },
     "leave_one_group_out": [
       {
-        "group": "xi_chemistry",
-        "n_features": 18,
-        "log_loss_without": 1.085,
-        "delta_log_loss": -0.004,
-        "helps": false
-      },
-      {
-        "group": "xi_pvp_duels",
-        "n_features": 7,
-        "log_loss_without": 1.0825,
-        "delta_log_loss": -0.0065,
-        "helps": false
-      },
-      {
-        "group": "coach_tactics",
-        "n_features": 17,
-        "log_loss_without": 1.082,
-        "delta_log_loss": -0.007,
-        "helps": false
+        "group": "elo_form_table",
+        "n_features": 40,
+        "log_loss_without": 1.0876,
+        "delta_log_loss": 0.0145,
+        "helps": true
       },
       {
         "group": "playstyle",
         "n_features": 36,
-        "log_loss_without": 1.0806,
-        "delta_log_loss": -0.0084,
-        "helps": false
+        "log_loss_without": 1.0823,
+        "delta_log_loss": 0.0092,
+        "helps": true
       },
       {
-        "group": "elo_form_table",
-        "n_features": 40,
-        "log_loss_without": 1.0794,
-        "delta_log_loss": -0.0096,
-        "helps": false
+        "group": "coach_tactics",
+        "n_features": 17,
+        "log_loss_without": 1.08,
+        "delta_log_loss": 0.0069,
+        "helps": true
+      },
+      {
+        "group": "xi_pvp_duels",
+        "n_features": 7,
+        "log_loss_without": 1.0758,
+        "delta_log_loss": 0.0027,
+        "helps": true
       },
       {
         "group": "discipline_referee",
         "n_features": 10,
-        "log_loss_without": 1.0779,
-        "delta_log_loss": -0.0111,
+        "log_loss_without": 1.0728,
+        "delta_log_loss": -0.0003,
+        "helps": false
+      },
+      {
+        "group": "xi_chemistry",
+        "n_features": 18,
+        "log_loss_without": 1.0725,
+        "delta_log_loss": -0.0006,
         "helps": false
       },
       {
         "group": "xi_player_strength",
         "n_features": 38,
-        "log_loss_without": 1.0732,
-        "delta_log_loss": -0.0158,
+        "log_loss_without": 1.0701,
+        "delta_log_loss": -0.003,
         "helps": false
       }
     ]
@@ -91,103 +91,103 @@
   "top_25_features": [
     {
       "feature": "match_card_chaos_index",
-      "importance": 230
+      "importance": 227
+    },
+    {
+      "feature": "xi_red_rate_home",
+      "importance": 180
     },
     {
       "feature": "xi_star_share_home",
-      "importance": 163
+      "importance": 175
+    },
+    {
+      "feature": "clearances_away_5",
+      "importance": 161
     },
     {
       "feature": "tackles_away_5",
       "importance": 159
     },
     {
-      "feature": "xi_yellow_p90_home",
-      "importance": 150
+      "feature": "crosses_home_5",
+      "importance": 149
     },
     {
-      "feature": "clearances_away_5",
-      "importance": 145
+      "feature": "xi_yellow_p90_home",
+      "importance": 140
     },
     {
       "feature": "xi_yellow_p90_away",
-      "importance": 142
+      "importance": 134
     },
     {
       "feature": "ref_home_wr",
-      "importance": 137
-    },
-    {
-      "feature": "xi_star_share_away",
-      "importance": 135
-    },
-    {
-      "feature": "crosses_home_5",
-      "importance": 131
-    },
-    {
-      "feature": "xi_red_rate_home",
-      "importance": 128
-    },
-    {
-      "feature": "xi_shots_p90_away",
-      "importance": 126
-    },
-    {
-      "feature": "xi_shots_p90_home",
-      "importance": 124
-    },
-    {
-      "feature": "pass_pct_diff",
-      "importance": 122
+      "importance": 132
     },
     {
       "feature": "poss_diff",
-      "importance": 118
+      "importance": 131
     },
     {
-      "feature": "poss_home_5",
-      "importance": 117
+      "feature": "pass_pct_diff",
+      "importance": 126
     },
     {
-      "feature": "xi_sot_p90_away",
-      "importance": 116
-    },
-    {
-      "feature": "xi_red_rate_away",
-      "importance": 114
+      "feature": "xi_star_share_away",
+      "importance": 126
     },
     {
       "feature": "ref_yellows_pg",
-      "importance": 114
+      "importance": 125
+    },
+    {
+      "feature": "xi_sot_p90_away",
+      "importance": 120
+    },
+    {
+      "feature": "poss_home_5",
+      "importance": 119
+    },
+    {
+      "feature": "xi_goals_p90_away",
+      "importance": 119
+    },
+    {
+      "feature": "xi_mins_14d_diff",
+      "importance": 119
     },
     {
       "feature": "fouls_home_5",
-      "importance": 113
+      "importance": 118
     },
     {
-      "feature": "shots_against_away_5",
+      "feature": "xi_shots_p90_away",
+      "importance": 116
+    },
+    {
+      "feature": "xi_mins_14d_away",
       "importance": 111
     },
     {
-      "feature": "xi_mins_30d_home",
-      "importance": 109
-    },
-    {
       "feature": "xi_chem_shared_games_diff",
-      "importance": 109
+      "importance": 111
     },
     {
-      "feature": "xi_gk_saves_p90_away",
-      "importance": 108
+      "feature": "shots_against_away_5",
+      "importance": 110
     },
     {
-      "feature": "xi_career_mins_diff",
+      "feature": "clearances_home_5",
+      "importance": 110
+    },
+    {
+      "feature": "xi_shots_p90_home",
+      "importance": 107
+    },
+    {
+      "feature": "xi_mins_30d_home",
       "importance": 106
-    },
-    {
-      "feature": "interceptions_away_5",
-      "importance": 105
     }
   ]
 }

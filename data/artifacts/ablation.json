@@ -1,16 +1,16 @@
 {
   "full": {
-    "log_loss": 1.016623697209139,
-    "brier": 0.603405229896772,
-    "accuracy": 0.5079365079365079,
-    "n": 1323
+    "log_loss": 1.017276039500101,
+    "brier": 0.6037217414804547,
+    "accuracy": 0.5112612612612613,
+    "n": 1332
   },
   "leave_one_group_out": {
     "elo": {
-      "log_loss": 1.0172460282667874,
-      "brier": 0.6031018598798734,
-      "accuracy": 0.5177626606198035,
-      "n": 1323,
+      "log_loss": 1.0180643463197308,
+      "brier": 0.6035905823545322,
+      "accuracy": 0.5195195195195195,
+      "n": 1332,
       "removed": [
         "elo_home",
         "elo_away",
@@ -18,10 +18,10 @@
       ]
     },
     "form": {
-      "log_loss": 1.0212340746906041,
-      "brier": 0.6064598446919093,
-      "accuracy": 0.5011337868480725,
-      "n": 1323,
+      "log_loss": 1.0196481400538593,
+      "brier": 0.6056048229840878,
+      "accuracy": 0.5015015015015015,
+      "n": 1332,
       "removed": [
         "form_pts_home_5",
         "form_pts_away_5",
@@ -34,10 +34,10 @@
       ]
     },
     "rest_h2h": {
-      "log_loss": 1.0207184067515191,
-      "brier": 0.606638166697312,
-      "accuracy": 0.5071806500377929,
-      "n": 1323,
+      "log_loss": 1.020536274072887,
+      "brier": 0.6066320959179327,
+      "accuracy": 0.5015015015015015,
+      "n": 1332,
       "removed": [
         "rest_days_home",
         "rest_days_away",
@@ -47,10 +47,10 @@
       ]
     },
     "shots_xg": {
-      "log_loss": 1.0093061761122584,
-      "brier": 0.6009877069950774,
-      "accuracy": 0.5139833711262283,
-      "n": 1323,
+      "log_loss": 1.01289815206763,
+      "brier": 0.6035676918850339,
+      "accuracy": 0.5075075075075075,
+      "n": 1332,
       "removed": [
         "roll_hs_for_5",
         "roll_as_for_5",
@@ -67,10 +67,10 @@
       ]
     },
     "odds": {
-      "log_loss": 1.027677838146417,
-      "brier": 0.6101142869835978,
-      "accuracy": 0.4943310657596372,
-      "n": 1323,
+      "log_loss": 1.026672264574908,
+      "brier": 0.6089913242023759,
+      "accuracy": 0.503003003003003,
+      "n": 1332,
       "removed": [
         "odds_home",
         "odds_draw",
@@ -81,10 +81,10 @@
       ]
     },
     "table": {
-      "log_loss": 1.0178047205470584,
-      "brier": 0.6048420253709422,
-      "accuracy": 0.5049130763416477,
-      "n": 1323,
+      "log_loss": 1.0178535215607805,
+      "brier": 0.6047589873678617,
+      "accuracy": 0.5052552552552553,
+      "n": 1332,
       "removed": [
         "rank_home",
         "rank_away",
@@ -97,10 +97,10 @@
       ]
     },
     "players": {
-      "log_loss": 1.0183916634200678,
-      "brier": 0.6050630298735771,
-      "accuracy": 0.5034013605442177,
-      "n": 1323,
+      "log_loss": 1.018281117886143,
+      "brier": 0.6050965760526962,
+      "accuracy": 0.5045045045045045,
+      "n": 1332,
       "removed": [
         "squad_goals_home_5",
         "squad_goals_away_5",
@@ -114,10 +114,10 @@
   },
   "group_only": {
     "elo": {
-      "log_loss": 1.0257563401422245,
-      "brier": 0.6140214562774963,
-      "accuracy": 0.4875283446712018,
-      "n": 1323,
+      "log_loss": 1.0259141098812405,
+      "brier": 0.6137627479643075,
+      "accuracy": 0.487987987987988,
+      "n": 1332,
       "features": [
         "elo_home",
         "elo_away",
@@ -125,10 +125,10 @@
       ]
     },
     "form": {
-      "log_loss": 1.0421262424550557,
-      "brier": 0.6249743595423808,
-      "accuracy": 0.47921390778533635,
-      "n": 1323,
+      "log_loss": 1.0415159757975287,
+      "brier": 0.6246301498099869,
+      "accuracy": 0.4804804804804805,
+      "n": 1332,
       "features": [
         "form_pts_home_5",
         "form_pts_away_5",
@@ -141,10 +141,10 @@
       ]
     },
     "rest_h2h": {
-      "log_loss": 1.0655819054762719,
-      "brier": 0.6381824070415989,
-      "accuracy": 0.4633408919123205,
-      "n": 1323,
+      "log_loss": 1.0644655493848318,
+      "brier": 0.6375013793887154,
+      "accuracy": 0.4647147147147147,
+      "n": 1332,
       "features": [
         "rest_days_home",
         "rest_days_away",
@@ -154,10 +154,10 @@
       ]
     },
     "shots_xg": {
-      "log_loss": 1.0529903704606507,
-      "brier": 0.6276414247424403,
-      "accuracy": 0.47845804988662133,
-      "n": 1323,
+      "log_loss": 1.0528145827177198,
+      "brier": 0.6274629237025302,
+      "accuracy": 0.47897897897897895,
+      "n": 1332,
       "features": [
         "roll_hs_for_5",
         "roll_as_for_5",
@@ -174,10 +174,10 @@
       ]
     },
     "odds": {
-      "log_loss": 1.0049292983270102,
-      "brier": 0.5976811829533267,
-      "accuracy": 0.5018896447467877,
-      "n": 1323,
+      "log_loss": 1.0052198004778339,
+      "brier": 0.5979379576654045,
+      "accuracy": 0.5007507507507507,
+      "n": 1332,
       "features": [
         "odds_home",
         "odds_draw",
@@ -188,10 +188,10 @@
       ]
     },
     "table": {
-      "log_loss": 1.0459989736236008,
-      "brier": 0.6264009179485829,
-      "accuracy": 0.47921390778533635,
-      "n": 1323,
+      "log_loss": 1.0445583592867815,
+      "brier": 0.6251971036245105,
+      "accuracy": 0.47597597597597596,
+      "n": 1332,
       "features": [
         "rank_home",
         "rank_away",
@@ -204,10 +204,10 @@
       ]
     },
     "players": {
-      "log_loss": 1.0575745021603336,
-      "brier": 0.631957835452517,
-      "accuracy": 0.4799697656840514,
-      "n": 1323,
+      "log_loss": 1.0571520200785596,
+      "brier": 0.6316320097542599,
+      "accuracy": 0.4804804804804805,
+      "n": 1332,
       "features": [
         "squad_goals_home_5",
         "squad_goals_away_5",
@@ -222,13 +222,13 @@
   "findings": [
     {
       "group": "odds",
-      "delta_log_loss_when_removed": 0.01105414093727819,
+      "delta_log_loss_when_removed": 0.009396225074806974,
       "useful": true,
       "leave_one_out": {
-        "log_loss": 1.027677838146417,
-        "brier": 0.6101142869835978,
-        "accuracy": 0.4943310657596372,
-        "n": 1323,
+        "log_loss": 1.026672264574908,
+        "brier": 0.6089913242023759,
+        "accuracy": 0.503003003003003,
+        "n": 1332,
         "removed": [
           "odds_home",
           "odds_draw",
@@ -239,10 +239,10 @@
         ]
       },
       "alone": {
-        "log_loss": 1.0049292983270102,
-        "brier": 0.5976811829533267,
-        "accuracy": 0.5018896447467877,
-        "n": 1323,
+        "log_loss": 1.0052198004778339,
+        "brier": 0.5979379576654045,
+        "accuracy": 0.5007507507507507,
+        "n": 1332,
         "features": [
           "odds_home",
           "odds_draw",
@@ -250,55 +250,18 @@
           "imp_home",
           "imp_draw",
           "imp_away"
-        ]
-      }
-    },
-    {
-      "group": "form",
-      "delta_log_loss_when_removed": 0.0046103774814652,
-      "useful": true,
-      "leave_one_out": {
-        "log_loss": 1.0212340746906041,
-        "brier": 0.6064598446919093,
-        "accuracy": 0.5011337868480725,
-        "n": 1323,
-        "removed": [
-          "form_pts_home_5",
-          "form_pts_away_5",
-          "form_gd_home_5",
-          "form_gd_away_5",
-          "form_pts_home_10",
-          "form_pts_away_10",
-          "home_form_home_5",
-          "away_form_away_5"
-        ]
-      },
-      "alone": {
-        "log_loss": 1.0421262424550557,
-        "brier": 0.6249743595423808,
-        "accuracy": 0.47921390778533635,
-        "n": 1323,
-        "features": [
-          "form_pts_home_5",
-          "form_pts_away_5",
-          "form_gd_home_5",
-          "form_gd_away_5",
-          "form_pts_home_10",
-          "form_pts_away_10",
-          "home_form_home_5",
-          "away_form_away_5"
         ]
       }
     },
     {
       "group": "rest_h2h",
-      "delta_log_loss_when_removed": 0.004094709542380226,
+      "delta_log_loss_when_removed": 0.003260234572785903,
       "useful": true,
       "leave_one_out": {
-        "log_loss": 1.0207184067515191,
-        "brier": 0.606638166697312,
-        "accuracy": 0.5071806500377929,
-        "n": 1323,
+        "log_loss": 1.020536274072887,
+        "brier": 0.6066320959179327,
+        "accuracy": 0.5015015015015015,
+        "n": 1332,
         "removed": [
           "rest_days_home",
           "rest_days_away",
@@ -308,28 +271,65 @@
         ]
       },
       "alone": {
-        "log_loss": 1.0655819054762719,
-        "brier": 0.6381824070415989,
-        "accuracy": 0.4633408919123205,
-        "n": 1323,
+        "log_loss": 1.0644655493848318,
+        "brier": 0.6375013793887154,
+        "accuracy": 0.4647147147147147,
+        "n": 1332,
         "features": [
           "rest_days_home",
           "rest_days_away",
           "rest_diff",
           "h2h_home_win_rate",
           "h2h_games"
+        ]
+      }
+    },
+    {
+      "group": "form",
+      "delta_log_loss_when_removed": 0.0023721005537582496,
+      "useful": true,
+      "leave_one_out": {
+        "log_loss": 1.0196481400538593,
+        "brier": 0.6056048229840878,
+        "accuracy": 0.5015015015015015,
+        "n": 1332,
+        "removed": [
+          "form_pts_home_5",
+          "form_pts_away_5",
+          "form_gd_home_5",
+          "form_gd_away_5",
+          "form_pts_home_10",
+          "form_pts_away_10",
+          "home_form_home_5",
+          "away_form_away_5"
+        ]
+      },
+      "alone": {
+        "log_loss": 1.0415159757975287,
+        "brier": 0.6246301498099869,
+        "accuracy": 0.4804804804804805,
+        "n": 1332,
+        "features": [
+          "form_pts_home_5",
+          "form_pts_away_5",
+          "form_gd_home_5",
+          "form_gd_away_5",
+          "form_pts_home_10",
+          "form_pts_away_10",
+          "home_form_home_5",
+          "away_form_away_5"
         ]
       }
     },
     {
       "group": "players",
-      "delta_log_loss_when_removed": 0.0017679662109288952,
+      "delta_log_loss_when_removed": 0.0010050783860420243,
       "useful": true,
       "leave_one_out": {
-        "log_loss": 1.0183916634200678,
-        "brier": 0.6050630298735771,
-        "accuracy": 0.5034013605442177,
-        "n": 1323,
+        "log_loss": 1.018281117886143,
+        "brier": 0.6050965760526962,
+        "accuracy": 0.5045045045045045,
+        "n": 1332,
         "removed": [
           "squad_goals_home_5",
           "squad_goals_away_5",
@@ -341,10 +341,10 @@
         ]
       },
       "alone": {
-        "log_loss": 1.0575745021603336,
-        "brier": 0.631957835452517,
-        "accuracy": 0.4799697656840514,
-        "n": 1323,
+        "log_loss": 1.0571520200785596,
+        "brier": 0.6316320097542599,
+        "accuracy": 0.4804804804804805,
+        "n": 1332,
         "features": [
           "squad_goals_home_5",
           "squad_goals_away_5",
@@ -353,55 +353,18 @@
           "scorer_depth_home",
           "scorer_depth_away",
           "player_strength_diff"
-        ]
-      }
-    },
-    {
-      "group": "table",
-      "delta_log_loss_when_removed": 0.0011810233379194734,
-      "useful": true,
-      "leave_one_out": {
-        "log_loss": 1.0178047205470584,
-        "brier": 0.6048420253709422,
-        "accuracy": 0.5049130763416477,
-        "n": 1323,
-        "removed": [
-          "rank_home",
-          "rank_away",
-          "pts_home",
-          "pts_away",
-          "gd_home",
-          "gd_away",
-          "rank_diff",
-          "pts_diff"
-        ]
-      },
-      "alone": {
-        "log_loss": 1.0459989736236008,
-        "brier": 0.6264009179485829,
-        "accuracy": 0.47921390778533635,
-        "n": 1323,
-        "features": [
-          "rank_home",
-          "rank_away",
-          "pts_home",
-          "pts_away",
-          "gd_home",
-          "gd_away",
-          "rank_diff",
-          "pts_diff"
         ]
       }
     },
     {
       "group": "elo",
-      "delta_log_loss_when_removed": 0.0006223310576485286,
+      "delta_log_loss_when_removed": 0.0007883068196297138,
       "useful": false,
       "leave_one_out": {
-        "log_loss": 1.0172460282667874,
-        "brier": 0.6031018598798734,
-        "accuracy": 0.5177626606198035,
-        "n": 1323,
+        "log_loss": 1.0180643463197308,
+        "brier": 0.6035905823545322,
+        "accuracy": 0.5195195195195195,
+        "n": 1332,
         "removed": [
           "elo_home",
           "elo_away",
@@ -409,10 +372,10 @@
         ]
       },
       "alone": {
-        "log_loss": 1.0257563401422245,
-        "brier": 0.6140214562774963,
-        "accuracy": 0.4875283446712018,
-        "n": 1323,
+        "log_loss": 1.0259141098812405,
+        "brier": 0.6137627479643075,
+        "accuracy": 0.487987987987988,
+        "n": 1332,
         "features": [
           "elo_home",
           "elo_away",
@@ -421,14 +384,51 @@
       }
     },
     {
-      "group": "shots_xg",
-      "delta_log_loss_when_removed": -0.007317521096880553,
+      "group": "table",
+      "delta_log_loss_when_removed": 0.000577482060679424,
       "useful": false,
       "leave_one_out": {
-        "log_loss": 1.0093061761122584,
-        "brier": 0.6009877069950774,
-        "accuracy": 0.5139833711262283,
-        "n": 1323,
+        "log_loss": 1.0178535215607805,
+        "brier": 0.6047589873678617,
+        "accuracy": 0.5052552552552553,
+        "n": 1332,
+        "removed": [
+          "rank_home",
+          "rank_away",
+          "pts_home",
+          "pts_away",
+          "gd_home",
+          "gd_away",
+          "rank_diff",
+          "pts_diff"
+        ]
+      },
+      "alone": {
+        "log_loss": 1.0445583592867815,
+        "brier": 0.6251971036245105,
+        "accuracy": 0.47597597597597596,
+        "n": 1332,
+        "features": [
+          "rank_home",
+          "rank_away",
+          "pts_home",
+          "pts_away",
+          "gd_home",
+          "gd_away",
+          "rank_diff",
+          "pts_diff"
+        ]
+      }
+    },
+    {
+      "group": "shots_xg",
+      "delta_log_loss_when_removed": -0.004377887432471139,
+      "useful": false,
+      "leave_one_out": {
+        "log_loss": 1.01289815206763,
+        "brier": 0.6035676918850339,
+        "accuracy": 0.5075075075075075,
+        "n": 1332,
         "removed": [
           "roll_hs_for_5",
           "roll_as_for_5",
@@ -445,10 +445,10 @@
         ]
       },
       "alone": {
-        "log_loss": 1.0529903704606507,
-        "brier": 0.6276414247424403,
-        "accuracy": 0.47845804988662133,
-        "n": 1323,
+        "log_loss": 1.0528145827177198,
+        "brier": 0.6274629237025302,
+        "accuracy": 0.47897897897897895,
+        "n": 1332,
         "features": [
           "roll_hs_for_5",
           "roll_as_for_5",
@@ -467,13 +467,18 @@
     }
   ],
   "selected_groups": [
-    "form",
     "rest_h2h",
+    "form",
     "players",
-    "table",
-    "elo"
+    "elo",
+    "table"
   ],
   "selected_features": [
+    "rest_days_home",
+    "rest_days_away",
+    "rest_diff",
+    "h2h_home_win_rate",
+    "h2h_games",
     "form_pts_home_5",
     "form_pts_away_5",
     "form_gd_home_5",
@@ -482,11 +487,6 @@
     "form_pts_away_10",
     "home_form_home_5",
     "away_form_away_5",
-    "rest_days_home",
-    "rest_days_away",
-    "rest_diff",
-    "h2h_home_win_rate",
-    "h2h_games",
     "squad_goals_home_5",
     "squad_goals_away_5",
     "top_scorer_goals_home",
@@ -494,6 +494,9 @@
     "scorer_depth_home",
     "scorer_depth_away",
     "player_strength_diff",
+    "elo_home",
+    "elo_away",
+    "elo_diff",
     "rank_home",
     "rank_away",
     "pts_home",
@@ -501,10 +504,7 @@
     "gd_home",
     "gd_away",
     "rank_diff",
-    "pts_diff",
-    "elo_home",
-    "elo_away",
-    "elo_diff"
+    "pts_diff"
   ],
   "odds_usage": "blended_post_hoc"
 }
