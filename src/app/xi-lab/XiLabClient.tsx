@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { TacticalPitch } from "@/components/TacticalPitch";
 
 function ClientProbBar({ home, draw, away }: { home: number; draw: number; away: number }) {
   const h = `${Math.max(home, 0.02) * 100}%`;
@@ -385,6 +386,21 @@ export function XiLabClient({
           </div>
         )}
       </div>
+
+      {/* Broadcast 2D Tactical Pitch with live chemistry links */}
+      <TacticalPitch
+        homeName={fixture.homeName}
+        awayName={fixture.awayName}
+        homePlayers={homeTeam.squad.filter((p) =>
+          mode === "bestHome" ? activeHomeNames.has(p.name) : activeHomeNames.has(p.id)
+        )}
+        awayPlayers={awayTeam.squad.filter((p) =>
+          mode === "bestAway" ? activeAwayNames.has(p.name) : activeAwayNames.has(p.id)
+        )}
+        homeDuos={homeTeam.topDuos}
+        awayDuos={awayTeam.topDuos}
+        onTogglePlayer={togglePlayer}
+      />
 
       {/* Interactive Squad Pickers */}
       <div className="grid gap-6 md:grid-cols-2">

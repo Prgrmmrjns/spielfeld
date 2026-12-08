@@ -1,6 +1,17 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import {
+  CartesianGrid,
+  ReferenceLine,
+  ResponsiveContainer,
+  Scatter,
+  ScatterChart,
+  Tooltip,
+  XAxis,
+  YAxis,
+  ZAxis,
+} from "recharts";
 
 export type KbPlayer = {
   id: string;
@@ -181,6 +192,80 @@ export function KickbaseClient({ data }: { data: KickbasePayload }) {
               <p className="text-xs text-muted leading-relaxed">{r.reason}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* Interactive Floor vs Ceiling Quadrant Chart */}
+      <section className="glass rounded-2xl p-5 md:p-6 space-y-4">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h2 className="display text-3xl">Floor vs. Ceiling Quadrant (Top 60 Players)</h2>
+            <p className="text-xs text-muted">
+              Top-right = Elite Captains (high floor + high ceiling) · Top-left = Boom-or-Bust Differentials
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3 text-[11px]">
+            <span className="inline-flex items-center gap-1.5 text-rose-300">
+              <span className="h-2.5 w-2.5 rounded-full bg-[#fb7185]" /> FWD
+            </span>
+            <span className="inline-flex items-center gap-1.5 text-emerald-300">
+              <span className="h-2.5 w-2.5 rounded-full bg-[#3ecf8e]" /> MID
+            </span>
+            <span className="inline-flex items-center gap-1.5 text-sky-300">
+              <span className="h-2.5 w-2.5 rounded-full bg-[#6aa7e8]" /> DEF
+            </span>
+            <span className="inline-flex items-center gap-1.5 text-amber-300">
+              <span className="h-2.5 w-2.5 rounded-full bg-[#fbbf24]" /> GK
+            </span>
+          </div>
+        </div>
+        <div className="h-80 w-full">
+          <ResponsiveContainer width="100%" height="100%">
+            <ScatterChart margin={{ top: 12, right: 20, bottom: 20, left: 0 }}>
+              <CartesianGrid stroke="rgba(255,255,255,0.08)" strokeDasharray="3 3" />
+              <XAxis
+                type="number"
+                dataKey="kbFloor"
+                name="Safe Floor"
+                tick={{ fill: "#9aab9a", fontSize: 11 }}
+                label={{ value: "Safe Floor Points →", position: "bottom", fill: "#9aab9a", fontSize: 11 }}
+              />
+              <YAxis
+                type="number"
+                dataKey="kbCeiling"
+                name="Ceiling Upside"
+                tick={{ fill: "#9aab9a", fontSize: 11 }}
+                label={{ value: "Ceiling Upside →", angle: -90, position: "insideLeft", fill: "#9aab9a", fontSize: 11 }}
+              />
+              <ZAxis type="number" dataKey="kbProjected" range={[45, 190]} />
+              <ReferenceLine x={70} stroke="rgba(255,255,255,0.2)" strokeDasharray="4 4" />
+              <ReferenceLine y={180} stroke="rgba(255,255,255,0.2)" strokeDasharray="4 4" />
+              <Tooltip
+                cursor={{ strokeDasharray: "3 3" }}
+                content={({ active, payload }) => {
+                  if (!active || !payload?.length) return null;
+                  const p = payload[0].payload as KbPlayer;
+                  return (
+                    <div className="rounded-xl border border-white/15 bg-[#0d1912] p-3 text-xs shadow-xl">
+                      <div className="font-semibold text-ink">
+                        {p.name} <span className="text-muted">({p.pos})</span>
+                      </div>
+                      <div className="text-[11px] text-muted">
+                        {p.teamName} {p.isHome ? "vs" : "@"} {p.oppName}
+                      </div>
+                      <div className="mt-1.5 text-emerald-300 font-semibold">
+                        Proj: {p.kbProjected.toFixed(0)} pts · Floor {p.kbFloor.toFixed(0)} · Ceil {p.kbCeiling.toFixed(0)}
+                      </div>
+                    </div>
+                  );
+                }}
+              />
+              <Scatter name="FWD" data={data.players.slice(0, 60).filter((p) => p.pos === "FWD")} fill="#fb7185" fillOpacity={0.85} />
+              <Scatter name="MID" data={data.players.slice(0, 60).filter((p) => p.pos === "MID")} fill="#3ecf8e" fillOpacity={0.85} />
+              <Scatter name="DEF" data={data.players.slice(0, 60).filter((p) => p.pos === "DEF")} fill="#6aa7e8" fillOpacity={0.85} />
+              <Scatter name="GK" data={data.players.slice(0, 60).filter((p) => p.pos === "GK")} fill="#fbbf24" fillOpacity={0.85} />
+            </ScatterChart>
+          </ResponsiveContainer>
         </div>
       </section>
 
