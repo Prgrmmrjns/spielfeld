@@ -54,3 +54,5 @@ dataset/*.parquet
 data/processed/pro_multi_league_features.parquet
 data/processed/rich_features.csv
 data/processed/rich_features.parquet
+hackathon/data/
+hackathon/features.csv

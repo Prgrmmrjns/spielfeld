@@ -1,0 +1,179 @@
+{
+  "n_rows": 2000,
+  "n_columns": 62,
+  "n_dual_pairs": 24,
+  "n_total_features": 38,
+  "median_cross_provider_pearson_r": 0.72,
+  "mean_cross_provider_pearson_r": 0.721,
+  "cross_provider_agreement": [
+    {
+      "feature": "first_time_tempo_passes_2s",
+      "opta_mean": 116.03,
+      "wy_mean": 108.41,
+      "pearson_r": 0.947,
+      "spearman_r": 0.953
+    },
+    {
+      "feature": "final_15min_final_third_passes",
+      "opta_mean": 18.95,
+      "wy_mean": 22.2,
+      "pearson_r": 0.944,
+      "spearman_r": 0.931
+    },
+    {
+      "feature": "shot_distance_total_open_play",
+      "opta_mean": 250.37,
+      "wy_mean": 220.21,
+      "pearson_r": 0.919,
+      "spearman_r": 0.914
+    },
+    {
+      "feature": "half_space_pass_receptions",
+      "opta_mean": 24.98,
+      "wy_mean": 30.41,
+      "pearson_r": 0.895,
+      "spearman_r": 0.87
+    },
+    {
+      "feature": "backward_reset_pass_dist",
+      "opta_mean": 506.45,
+      "wy_mean": 533.77,
+      "pearson_r": 0.89,
+      "spearman_r": 0.899
+    },
+    {
+      "feature": "set_piece_sequence_shots_10s",
+      "opta_mean": 3.43,
+      "wy_mean": 3.01,
+      "pearson_r": 0.889,
+      "spearman_r": 0.88
+    },
+    {
+      "feature": "final_third_pass_entries",
+      "opta_mean": 29.85,
+      "wy_mean": 33.98,
+      "pearson_r": 0.868,
+      "spearman_r": 0.858
+    },
+    {
+      "feature": "zone14_pass_receptions",
+      "opta_mean": 10.0,
+      "wy_mean": 11.69,
+      "pearson_r": 0.848,
+      "spearman_r": 0.789
+    },
+    {
+      "feature": "penalty_box_pass_entries",
+      "opta_mean": 10.0,
+      "wy_mean": 14.26,
+      "pearson_r": 0.833,
+      "spearman_r": 0.825
+    },
+    {
+      "feature": "attacking_box_aerial_wins",
+      "opta_mean": 1.86,
+      "wy_mean": 2.3,
+      "pearson_r": 0.793,
+      "spearman_r": 0.782
+    },
+    {
+      "feature": "prog_pass_x_gain",
+      "opta_mean": 1513.03,
+      "wy_mean": 1928.4,
+      "pearson_r": 0.745,
+      "spearman_r": 0.783
+    },
+    {
+      "feature": "switches_of_play",
+      "opta_mean": 15.57,
+      "wy_mean": 22.87,
+      "pearson_r": 0.722,
+      "spearman_r": 0.738
+    },
+    {
+      "feature": "tactical_transition_fouls_8s",
+      "opta_mean": 5.86,
+      "wy_mean": 5.12,
+      "pearson_r": 0.717,
+      "spearman_r": 0.709
+    },
+    {
+      "feature": "first_15min_high_press_actions",
+      "opta_mean": 4.38,
+      "wy_mean": 9.44,
+      "pearson_r": 0.709,
+      "spearman_r": 0.699
+    },
+    {
+      "feature": "sustained_buildup_chains_8p",
+      "opta_mean": 1.12,
+      "wy_mean": 9.06,
+      "pearson_r": 0.698,
+      "spearman_r": 0.616
+    },
+    {
+      "feature": "cutback_passes",
+      "opta_mean": 2.29,
+      "wy_mean": 3.62,
+      "pearson_r": 0.693,
+      "spearman_r": 0.666
+    },
+    {
+      "feature": "direct_long_pass_dist",
+      "opta_mean": 907.15,
+      "wy_mean": 1269.84,
+      "pearson_r": 0.659,
+      "spearman_r": 0.669
+    },
+    {
+      "feature": "long_throw_ins_att_third",
+      "opta_mean": 3.18,
+      "wy_mean": 5.27,
+      "pearson_r": 0.644,
+      "spearman_r": 0.636
+    },
+    {
+      "feature": "fast_break_shots_10s",
+      "opta_mean": 2.19,
+      "wy_mean": 3.71,
+      "pearson_r": 0.562,
+      "spearman_r": 0.534
+    },
+    {
+      "feature": "deep_box_clearances",
+      "opta_mean": 15.79,
+      "wy_mean": 2.98,
+      "pearson_r": 0.556,
+      "spearman_r": 0.528
+    },
+    {
+      "feature": "high_zone_recoveries",
+      "opta_mean": 5.53,
+      "wy_mean": 14.03,
+      "pearson_r": 0.504,
+      "spearman_r": 0.473
+    },
+    {
+      "feature": "offensive_dribble_wins_att_half",
+      "opta_mean": 4.68,
+      "wy_mean": 12.31,
+      "pearson_r": 0.486,
+      "spearman_r": 0.472
+    },
+    {
+      "feature": "gegenpress_recoveries_6s",
+      "opta_mean": 12.22,
+      "wy_mean": 41.21,
+      "pearson_r": 0.42,
+      "spearman_r": 0.409
+    },
+    {
+      "feature": "mid_block_interceptions",
+      "opta_mean": 3.95,
+      "wy_mean": 9.41,
+      "pearson_r": 0.368,
+      "spearman_r": 0.355
+    }
+  ],
+  "high_redundancy_pairs_gt_080": []
+}

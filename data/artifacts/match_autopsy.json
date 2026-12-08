@@ -1,0 +1,4014 @@
+{
+  "generatedAt": "2026-12-08T09:59:38.278758+00:00",
+  "nMatchesAnalyzed": 1017,
+  "mythBusters": [
+    {
+      "metric": "More Shots on Target",
+      "winRate": 82.9,
+      "n": 684
+    },
+    {
+      "metric": "More Total Shots",
+      "winRate": 64.5,
+      "n": 733
+    },
+    {
+      "metric": "Higher Pass Accuracy",
+      "winRate": 62.2,
+      "n": 500
+    },
+    {
+      "metric": "More Corners Won",
+      "winRate": 56.3,
+      "n": 680
+    },
+    {
+      "metric": "More Possession",
+      "winRate": 55.3,
+      "n": 758
+    },
+    {
+      "metric": "Fewer Yellow Cards",
+      "winRate": 54.5,
+      "n": 585
+    },
+    {
+      "metric": "More Tackles Won",
+      "winRate": 46.6,
+      "n": 678
+    },
+    {
+      "metric": "More GK Saves",
+      "winRate": 39.0,
+      "n": 684
+    }
+  ],
+  "recentMatches": [
+    {
+      "matchId": "401884727",
+      "season": 2026,
+      "matchday": 11,
+      "kickoff": "2026-11-29",
+      "homeSlug": "dortmund",
+      "awaySlug": "leverkusen",
+      "homeName": "Borussia Dortmund",
+      "awayName": "Bayer Leverkusen",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "result": "A",
+      "winner": "Bayer Leverkusen",
+      "archetype": "Controlled Execution",
+      "reasons": [
+        "Out-created Borussia Dortmund 7–4 in shots on target (25–13 total shots).",
+        "Edged key moments with 1% pass accuracy and 21 defensive stops."
+      ],
+      "motm": {
+        "name": "Patrik Schick",
+        "team": "Bayer Leverkusen",
+        "pos": "FWD",
+        "goals": 1,
+        "assists": 0,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 88
+      },
+      "referee": null,
+      "formations": "3-1-4-2 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 48.6,
+          "away": 51.4
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.9
+        },
+        {
+          "label": "Total Shots",
+          "home": 13,
+          "away": 25
+        },
+        {
+          "label": "Shots on Target",
+          "home": 4,
+          "away": 7
+        },
+        {
+          "label": "Corners",
+          "home": 2,
+          "away": 5
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 27,
+          "away": 21
+        },
+        {
+          "label": "GK Saves",
+          "home": 5,
+          "away": 3
+        },
+        {
+          "label": "Fouls",
+          "home": 11,
+          "away": 7
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 1
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 48.6,
+          "away": 51.4
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.9
+        },
+        {
+          "axis": "On Target",
+          "home": 40.0,
+          "away": 70.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 58.5,
+          "away": 100.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 75.6,
+          "away": 58.8
+        },
+        {
+          "axis": "Pressure",
+          "home": 18.0,
+          "away": 45.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884725",
+      "season": 2026,
+      "matchday": 11,
+      "kickoff": "2026-11-29",
+      "homeSlug": "hoffenheim",
+      "awaySlug": "augsburg",
+      "homeName": "TSG Hoffenheim",
+      "awayName": "FC Augsburg",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "result": "A",
+      "winner": "FC Augsburg",
+      "archetype": "Controlled Execution",
+      "reasons": [
+        "Out-created TSG Hoffenheim 8–4 in shots on target (19–13 total shots).",
+        "Brick-wall goalkeeping: 4 saves while allowing only 0 goals.",
+        "Disciplinary swing: TSG Hoffenheim received a red card."
+      ],
+      "motm": {
+        "name": "Fabian Rieder",
+        "team": "FC Augsburg",
+        "pos": "MID",
+        "goals": 1,
+        "assists": 1,
+        "sot": 1,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "3-4-2-1 vs 3-4-2-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 47.2,
+          "away": 52.8
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 13,
+          "away": 19
+        },
+        {
+          "label": "Shots on Target",
+          "home": 4,
+          "away": 8
+        },
+        {
+          "label": "Corners",
+          "home": 8,
+          "away": 7
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 28,
+          "away": 26
+        },
+        {
+          "label": "GK Saves",
+          "home": 3,
+          "away": 4
+        },
+        {
+          "label": "Fouls",
+          "home": 10,
+          "away": 12
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 0,
+          "away": 2
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 47.2,
+          "away": 52.8
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 40.0,
+          "away": 80.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 58.5,
+          "away": 85.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 78.4,
+          "away": 72.8
+        },
+        {
+          "axis": "Pressure",
+          "home": 72.0,
+          "away": 63.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884724",
+      "season": 2026,
+      "matchday": 11,
+      "kickoff": "2026-11-29",
+      "homeSlug": "freiburg",
+      "awaySlug": "leipzig",
+      "homeName": "SC Freiburg",
+      "awayName": "RB Leipzig",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "result": "D",
+      "winner": "Draw",
+      "archetype": "Chaotic Goal-Fest Draw",
+      "reasons": [
+        "RB Leipzig created more on-target danger (3–6 SoT) but couldn't put it away.",
+        "Possession split 47%–53% with 13–16 total shots."
+      ],
+      "motm": {
+        "name": "Christoph Baumgartner",
+        "team": "RB Leipzig",
+        "pos": "DEF",
+        "goals": 1,
+        "assists": 0,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 24
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 46.9,
+          "away": 53.1
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 13,
+          "away": 16
+        },
+        {
+          "label": "Shots on Target",
+          "home": 3,
+          "away": 6
+        },
+        {
+          "label": "Corners",
+          "home": 4,
+          "away": 4
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 32,
+          "away": 37
+        },
+        {
+          "label": "GK Saves",
+          "home": 4,
+          "away": 1
+        },
+        {
+          "label": "Fouls",
+          "home": 10,
+          "away": 15
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 0,
+          "away": 3
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 46.9,
+          "away": 53.1
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 30.0,
+          "away": 60.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 58.5,
+          "away": 72.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 89.6,
+          "away": 100.0
+        },
+        {
+          "axis": "Pressure",
+          "home": 36.0,
+          "away": 36.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884726",
+      "season": 2026,
+      "matchday": 11,
+      "kickoff": "2026-11-28",
+      "homeSlug": "stuttgart",
+      "awaySlug": "frankfurt",
+      "homeName": "VfB Stuttgart",
+      "awayName": "Eintracht Frankfurt",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "result": "D",
+      "winner": "Draw",
+      "archetype": "Chaotic Goal-Fest Draw",
+      "reasons": [
+        "Goalkeeper rescue: VfB Stuttgart made 5 saves to protect the point.",
+        "Possession split 48%–52% with 19–20 total shots."
+      ],
+      "motm": {
+        "name": "Jonathan Burkardt",
+        "team": "Eintracht Frankfurt",
+        "pos": "FWD",
+        "goals": 0,
+        "assists": 1,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "3-4-1-2 vs 4-4-2",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 47.5,
+          "away": 52.5
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 19,
+          "away": 20
+        },
+        {
+          "label": "Shots on Target",
+          "home": 5,
+          "away": 7
+        },
+        {
+          "label": "Corners",
+          "home": 6,
+          "away": 8
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 39,
+          "away": 24
+        },
+        {
+          "label": "GK Saves",
+          "home": 5,
+          "away": 3
+        },
+        {
+          "label": "Fouls",
+          "home": 13,
+          "away": 9
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 4,
+          "away": 1
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 47.5,
+          "away": 52.5
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 50.0,
+          "away": 70.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 85.5,
+          "away": 90.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 100.0,
+          "away": 67.2
+        },
+        {
+          "axis": "Pressure",
+          "home": 54.0,
+          "away": 72.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884719",
+      "season": 2026,
+      "matchday": 11,
+      "kickoff": "2026-11-28",
+      "homeSlug": "paderborn",
+      "awaySlug": "schalke",
+      "homeName": "Paderborn",
+      "awayName": "Schalke 04",
+      "homeGoals": 8,
+      "awayGoals": 1,
+      "result": "H",
+      "winner": "Paderborn",
+      "archetype": "Total Domination",
+      "reasons": [
+        "Out-created Schalke 04 11–3 in shots on target (24–8 total shots).",
+        "Controlled the ball (56% possession, 1% pass accuracy vs 1%).",
+        "Won the physical midfield battle (34 tackles + interceptions vs 23)."
+      ],
+      "motm": {
+        "name": "Stefano Marino",
+        "team": "Paderborn",
+        "pos": "FWD",
+        "goals": 3,
+        "assists": 0,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 59
+      },
+      "referee": null,
+      "formations": "3-4-2-1 vs 4-3-2-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 56.5,
+          "away": 43.5
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "label": "Total Shots",
+          "home": 24,
+          "away": 8
+        },
+        {
+          "label": "Shots on Target",
+          "home": 11,
+          "away": 3
+        },
+        {
+          "label": "Corners",
+          "home": 2,
+          "away": 3
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 34,
+          "away": 23
+        },
+        {
+          "label": "GK Saves",
+          "home": 2,
+          "away": 3
+        },
+        {
+          "label": "Fouls",
+          "home": 7,
+          "away": 8
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 0,
+          "away": 2
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 56.5,
+          "away": 43.5
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "axis": "On Target",
+          "home": 100.0,
+          "away": 30.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 100.0,
+          "away": 36.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 95.2,
+          "away": 64.4
+        },
+        {
+          "axis": "Pressure",
+          "home": 18.0,
+          "away": 27.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884723",
+      "season": 2026,
+      "matchday": 11,
+      "kickoff": "2026-11-28",
+      "homeSlug": "mainz",
+      "awaySlug": "union",
+      "homeName": "Mainz 05",
+      "awayName": "Union Berlin",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "result": "H",
+      "winner": "Mainz 05",
+      "archetype": "Controlled Execution",
+      "reasons": [
+        "Out-created Union Berlin 6–4 in shots on target (17–10 total shots).",
+        "Won the physical midfield battle (25 tackles + interceptions vs 16)."
+      ],
+      "motm": {
+        "name": "Phillip Tietz",
+        "team": "Mainz 05",
+        "pos": "DEF",
+        "goals": 1,
+        "assists": 0,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 24
+      },
+      "referee": null,
+      "formations": "3-5-2 vs 4-4-2",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 51.8,
+          "away": 48.2
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "label": "Total Shots",
+          "home": 17,
+          "away": 10
+        },
+        {
+          "label": "Shots on Target",
+          "home": 6,
+          "away": 4
+        },
+        {
+          "label": "Corners",
+          "home": 6,
+          "away": 4
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 25,
+          "away": 16
+        },
+        {
+          "label": "GK Saves",
+          "home": 3,
+          "away": 4
+        },
+        {
+          "label": "Fouls",
+          "home": 10,
+          "away": 12
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 1
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 51.8,
+          "away": 48.2
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "axis": "On Target",
+          "home": 60.0,
+          "away": 40.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 76.5,
+          "away": 45.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 70.0,
+          "away": 44.8
+        },
+        {
+          "axis": "Pressure",
+          "home": 54.0,
+          "away": 36.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884722",
+      "season": 2026,
+      "matchday": 11,
+      "kickoff": "2026-11-28",
+      "homeSlug": "hamburg",
+      "awaySlug": "bayern",
+      "homeName": "Hamburger SV",
+      "awayName": "Bayern München",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "result": "D",
+      "winner": "Draw",
+      "archetype": "Tactical Stalemate",
+      "reasons": [
+        "Hamburger SV created more on-target danger (3–0 SoT) but couldn't put it away.",
+        "Possession split 27%–73% with 9–11 total shots."
+      ],
+      "motm": {
+        "name": "Jonas Urbig",
+        "team": "Bayern München",
+        "pos": "GK",
+        "goals": 0,
+        "assists": 0,
+        "sot": 0,
+        "saves": 4,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "5-3-2 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 26.8,
+          "away": 73.2
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.9
+        },
+        {
+          "label": "Total Shots",
+          "home": 9,
+          "away": 11
+        },
+        {
+          "label": "Shots on Target",
+          "home": 3,
+          "away": 0
+        },
+        {
+          "label": "Corners",
+          "home": 4,
+          "away": 4
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 40,
+          "away": 24
+        },
+        {
+          "label": "GK Saves",
+          "home": 0,
+          "away": 4
+        },
+        {
+          "label": "Fouls",
+          "home": 15,
+          "away": 8
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 3,
+          "away": 0
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 26.8,
+          "away": 73.2
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.9
+        },
+        {
+          "axis": "On Target",
+          "home": 30.0,
+          "away": 0.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 40.5,
+          "away": 49.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 100.0,
+          "away": 67.2
+        },
+        {
+          "axis": "Pressure",
+          "home": 36.0,
+          "away": 36.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884721",
+      "season": 2026,
+      "matchday": 11,
+      "kickoff": "2026-11-28",
+      "homeSlug": "koeln",
+      "awaySlug": "elversberg",
+      "homeName": "1. FC Köln",
+      "awayName": "SV Elversberg",
+      "homeGoals": 5,
+      "awayGoals": 0,
+      "result": "H",
+      "winner": "1. FC Köln",
+      "archetype": "Goalkeeper Masterclass",
+      "reasons": [
+        "Brick-wall goalkeeping: 6 saves while allowing only 0 goals.",
+        "Won the physical midfield battle (40 tackles + interceptions vs 31)."
+      ],
+      "motm": {
+        "name": "Marius Bulter",
+        "team": "1. FC Köln",
+        "pos": "FWD",
+        "goals": 3,
+        "assists": 0,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 73
+      },
+      "referee": null,
+      "formations": "3-1-4-2 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 46.6,
+          "away": 53.4
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 19,
+          "away": 24
+        },
+        {
+          "label": "Shots on Target",
+          "home": 6,
+          "away": 6
+        },
+        {
+          "label": "Corners",
+          "home": 5,
+          "away": 10
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 40,
+          "away": 31
+        },
+        {
+          "label": "GK Saves",
+          "home": 6,
+          "away": 1
+        },
+        {
+          "label": "Fouls",
+          "home": 5,
+          "away": 10
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 1,
+          "away": 1
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 46.6,
+          "away": 53.4
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 60.0,
+          "away": 60.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 85.5,
+          "away": 100.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 100.0,
+          "away": 86.8
+        },
+        {
+          "axis": "Pressure",
+          "home": 45.0,
+          "away": 90.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884720",
+      "season": 2026,
+      "matchday": 11,
+      "kickoff": "2026-11-27",
+      "homeSlug": "bremen",
+      "awaySlug": "gladbach",
+      "homeName": "Werder Bremen",
+      "awayName": "Borussia Mönchengladbach",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "result": "D",
+      "winner": "Draw",
+      "archetype": "Chaotic Goal-Fest Draw",
+      "reasons": [
+        "Goalkeeper rescue: Borussia Mönchengladbach made 5 saves to protect the point.",
+        "Possession split 59%–41% with 20–20 total shots."
+      ],
+      "motm": {
+        "name": "Eren Dinkci",
+        "team": "Werder Bremen",
+        "pos": "MID",
+        "goals": 2,
+        "assists": 0,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 3-4-2-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 59.1,
+          "away": 40.9
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 20,
+          "away": 20
+        },
+        {
+          "label": "Shots on Target",
+          "home": 8,
+          "away": 6
+        },
+        {
+          "label": "Corners",
+          "home": 7,
+          "away": 4
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 28,
+          "away": 20
+        },
+        {
+          "label": "GK Saves",
+          "home": 3,
+          "away": 5
+        },
+        {
+          "label": "Fouls",
+          "home": 10,
+          "away": 11
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 3
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 59.1,
+          "away": 40.9
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 80.0,
+          "away": 60.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 90.0,
+          "away": 90.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 78.4,
+          "away": 56.0
+        },
+        {
+          "axis": "Pressure",
+          "home": 63.0,
+          "away": 36.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884730",
+      "season": 2026,
+      "matchday": 10,
+      "kickoff": "2026-11-22",
+      "homeSlug": "bremen",
+      "awaySlug": "hamburg",
+      "homeName": "Werder Bremen",
+      "awayName": "Hamburger SV",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "result": "H",
+      "winner": "Werder Bremen",
+      "archetype": "Controlled Execution",
+      "reasons": [
+        "Out-created Hamburger SV 7–2 in shots on target (18–17 total shots).",
+        "Edged key moments with 1% pass accuracy and 27 defensive stops."
+      ],
+      "motm": {
+        "name": "Justin Njinmah",
+        "team": "Werder Bremen",
+        "pos": "MID",
+        "goals": 2,
+        "assists": 0,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 88
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 3-5-2",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 53.3,
+          "away": 46.7
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 18,
+          "away": 17
+        },
+        {
+          "label": "Shots on Target",
+          "home": 7,
+          "away": 2
+        },
+        {
+          "label": "Corners",
+          "home": 1,
+          "away": 8
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 27,
+          "away": 28
+        },
+        {
+          "label": "GK Saves",
+          "home": 1,
+          "away": 3
+        },
+        {
+          "label": "Fouls",
+          "home": 12,
+          "away": 11
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 3,
+          "away": 3
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 53.3,
+          "away": 46.7
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 70.0,
+          "away": 20.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 81.0,
+          "away": 76.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 75.6,
+          "away": 78.4
+        },
+        {
+          "axis": "Pressure",
+          "home": 9.0,
+          "away": 72.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884733",
+      "season": 2026,
+      "matchday": 10,
+      "kickoff": "2026-11-22",
+      "homeSlug": "augsburg",
+      "awaySlug": "mainz",
+      "homeName": "FC Augsburg",
+      "awayName": "Mainz 05",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "result": "H",
+      "winner": "FC Augsburg",
+      "archetype": "Controlled Execution",
+      "reasons": [
+        "Out-created Mainz 05 9–4 in shots on target (22–7 total shots).",
+        "Edged key moments with 1% pass accuracy and 32 defensive stops."
+      ],
+      "motm": {
+        "name": "Michael Gregoritsch",
+        "team": "FC Augsburg",
+        "pos": "FWD",
+        "goals": 2,
+        "assists": 0,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 73
+      },
+      "referee": null,
+      "formations": "3-4-2-1 vs 3-1-4-2",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 49.5,
+          "away": 50.5
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 22,
+          "away": 7
+        },
+        {
+          "label": "Shots on Target",
+          "home": 9,
+          "away": 4
+        },
+        {
+          "label": "Corners",
+          "home": 6,
+          "away": 0
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 32,
+          "away": 33
+        },
+        {
+          "label": "GK Saves",
+          "home": 3,
+          "away": 6
+        },
+        {
+          "label": "Fouls",
+          "home": 10,
+          "away": 12
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 1,
+          "away": 3
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 49.5,
+          "away": 50.5
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 90.0,
+          "away": 40.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 99.0,
+          "away": 31.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 89.6,
+          "away": 92.4
+        },
+        {
+          "axis": "Pressure",
+          "home": 54.0,
+          "away": 0.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884729",
+      "season": 2026,
+      "matchday": 10,
+      "kickoff": "2026-11-21",
+      "homeSlug": "schalke",
+      "awaySlug": "stuttgart",
+      "homeName": "Schalke 04",
+      "awayName": "VfB Stuttgart",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "result": "D",
+      "winner": "Draw",
+      "archetype": "Shared Spoils",
+      "reasons": [
+        "Schalke 04 created more on-target danger (7–4 SoT) but couldn't put it away.",
+        "Goalkeeper rescue: VfB Stuttgart made 7 saves to protect the point.",
+        "Possession split 43%–57% with 21–15 total shots."
+      ],
+      "motm": {
+        "name": "Dennis Seimen",
+        "team": "VfB Stuttgart",
+        "pos": "GK",
+        "goals": 0,
+        "assists": 0,
+        "sot": 0,
+        "saves": 7,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-3-2-1 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 43.1,
+          "away": 56.9
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 21,
+          "away": 15
+        },
+        {
+          "label": "Shots on Target",
+          "home": 7,
+          "away": 4
+        },
+        {
+          "label": "Corners",
+          "home": 4,
+          "away": 5
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 34,
+          "away": 26
+        },
+        {
+          "label": "GK Saves",
+          "home": 3,
+          "away": 7
+        },
+        {
+          "label": "Fouls",
+          "home": 9,
+          "away": 11
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 0,
+          "away": 1
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 43.1,
+          "away": 56.9
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 70.0,
+          "away": 40.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 94.5,
+          "away": 67.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 95.2,
+          "away": 72.8
+        },
+        {
+          "axis": "Pressure",
+          "home": 36.0,
+          "away": 45.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884732",
+      "season": 2026,
+      "matchday": 10,
+      "kickoff": "2026-11-21",
+      "homeSlug": "union",
+      "awaySlug": "leipzig",
+      "homeName": "Union Berlin",
+      "awayName": "RB Leipzig",
+      "homeGoals": 1,
+      "awayGoals": 5,
+      "result": "A",
+      "winner": "RB Leipzig",
+      "archetype": "Total Domination",
+      "reasons": [
+        "Out-created Union Berlin 10–8 in shots on target (32–13 total shots).",
+        "Controlled the ball (67% possession, 1% pass accuracy vs 1%).",
+        "Brick-wall goalkeeping: 6 saves while allowing only 1 goal."
+      ],
+      "motm": {
+        "name": "Brajan Gruda",
+        "team": "RB Leipzig",
+        "pos": "MID",
+        "goals": 1,
+        "assists": 1,
+        "sot": 1,
+        "saves": 0,
+        "minutes": 75
+      },
+      "referee": null,
+      "formations": "4-1-3-2 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 33.2,
+          "away": 66.8
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.7,
+          "away": 0.9
+        },
+        {
+          "label": "Total Shots",
+          "home": 13,
+          "away": 32
+        },
+        {
+          "label": "Shots on Target",
+          "home": 8,
+          "away": 10
+        },
+        {
+          "label": "Corners",
+          "home": 4,
+          "away": 8
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 37,
+          "away": 27
+        },
+        {
+          "label": "GK Saves",
+          "home": 5,
+          "away": 6
+        },
+        {
+          "label": "Fouls",
+          "home": 10,
+          "away": 12
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 2
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 33.2,
+          "away": 66.8
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.7,
+          "away": 0.9
+        },
+        {
+          "axis": "On Target",
+          "home": 80.0,
+          "away": 100.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 58.5,
+          "away": 100.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 100.0,
+          "away": 75.6
+        },
+        {
+          "axis": "Pressure",
+          "home": 36.0,
+          "away": 72.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884734",
+      "season": 2026,
+      "matchday": 10,
+      "kickoff": "2026-11-21",
+      "homeSlug": "frankfurt",
+      "awaySlug": "hoffenheim",
+      "homeName": "Eintracht Frankfurt",
+      "awayName": "TSG Hoffenheim",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "result": "H",
+      "winner": "Eintracht Frankfurt",
+      "archetype": "Clinical Counter-Punch",
+      "reasons": [
+        "Out-created TSG Hoffenheim 6–4 in shots on target (21–16 total shots).",
+        "Thrived without the ball: won despite only 42% possession via direct transitions.",
+        "Brick-wall goalkeeping: 5 saves while allowing only 0 goals."
+      ],
+      "motm": {
+        "name": "Jonathan Burkardt",
+        "team": "Eintracht Frankfurt",
+        "pos": "FWD",
+        "goals": 1,
+        "assists": 0,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 84
+      },
+      "referee": null,
+      "formations": "4-4-2 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 41.5,
+          "away": 58.5
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.7,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 21,
+          "away": 16
+        },
+        {
+          "label": "Shots on Target",
+          "home": 6,
+          "away": 4
+        },
+        {
+          "label": "Corners",
+          "home": 9,
+          "away": 5
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 33,
+          "away": 35
+        },
+        {
+          "label": "GK Saves",
+          "home": 5,
+          "away": 5
+        },
+        {
+          "label": "Fouls",
+          "home": 11,
+          "away": 12
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 2
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 41.5,
+          "away": 58.5
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.7,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 60.0,
+          "away": 40.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 94.5,
+          "away": 72.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 92.4,
+          "away": 98.0
+        },
+        {
+          "axis": "Pressure",
+          "home": 81.0,
+          "away": 45.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884728",
+      "season": 2026,
+      "matchday": 10,
+      "kickoff": "2026-11-21",
+      "homeSlug": "elversberg",
+      "awaySlug": "freiburg",
+      "homeName": "SV Elversberg",
+      "awayName": "SC Freiburg",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "result": "A",
+      "winner": "SC Freiburg",
+      "archetype": "Smash & Grab",
+      "reasons": [
+        "Thrived without the ball: won despite only 42% possession via direct transitions.",
+        "Won the physical midfield battle (29 tackles + interceptions vs 16)."
+      ],
+      "motm": {
+        "name": "Igor Matanovic",
+        "team": "SC Freiburg",
+        "pos": "FWD",
+        "goals": 1,
+        "assists": 0,
+        "sot": 1,
+        "saves": 0,
+        "minutes": 81
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 57.6,
+          "away": 42.4
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.9,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 10,
+          "away": 9
+        },
+        {
+          "label": "Shots on Target",
+          "home": 2,
+          "away": 1
+        },
+        {
+          "label": "Corners",
+          "home": 5,
+          "away": 3
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 16,
+          "away": 29
+        },
+        {
+          "label": "GK Saves",
+          "home": 0,
+          "away": 1
+        },
+        {
+          "label": "Fouls",
+          "home": 12,
+          "away": 11
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 0,
+          "away": 3
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 57.6,
+          "away": 42.4
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.9,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 20.0,
+          "away": 10.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 45.0,
+          "away": 40.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 44.8,
+          "away": 81.2
+        },
+        {
+          "axis": "Pressure",
+          "home": 45.0,
+          "away": 27.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884735",
+      "season": 2026,
+      "matchday": 10,
+      "kickoff": "2026-11-21",
+      "homeSlug": "leverkusen",
+      "awaySlug": "paderborn",
+      "homeName": "Bayer Leverkusen",
+      "awayName": "Paderborn",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "result": "H",
+      "winner": "Bayer Leverkusen",
+      "archetype": "Total Domination",
+      "reasons": [
+        "Out-created Paderborn 10–1 in shots on target (20–8 total shots).",
+        "Controlled the ball (64% possession, 1% pass accuracy vs 1%).",
+        "Won the physical midfield battle (20 tackles + interceptions vs 15)."
+      ],
+      "motm": {
+        "name": "Afonso Moreira",
+        "team": "Bayer Leverkusen",
+        "pos": "MID",
+        "goals": 2,
+        "assists": 1,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 3-4-2-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 63.7,
+          "away": 36.3
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.9,
+          "away": 0.9
+        },
+        {
+          "label": "Total Shots",
+          "home": 20,
+          "away": 8
+        },
+        {
+          "label": "Shots on Target",
+          "home": 10,
+          "away": 1
+        },
+        {
+          "label": "Corners",
+          "home": 8,
+          "away": 3
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 20,
+          "away": 15
+        },
+        {
+          "label": "GK Saves",
+          "home": 1,
+          "away": 7
+        },
+        {
+          "label": "Fouls",
+          "home": 9,
+          "away": 8
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 0
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 63.7,
+          "away": 36.3
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.9,
+          "away": 0.9
+        },
+        {
+          "axis": "On Target",
+          "home": 100.0,
+          "away": 10.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 90.0,
+          "away": 36.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 56.0,
+          "away": 42.0
+        },
+        {
+          "axis": "Pressure",
+          "home": 72.0,
+          "away": 27.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884731",
+      "season": 2026,
+      "matchday": 10,
+      "kickoff": "2026-11-21",
+      "homeSlug": "gladbach",
+      "awaySlug": "dortmund",
+      "homeName": "Borussia Mönchengladbach",
+      "awayName": "Borussia Dortmund",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "result": "A",
+      "winner": "Borussia Dortmund",
+      "archetype": "Total Domination",
+      "reasons": [
+        "Out-created Borussia Mönchengladbach 5–2 in shots on target (15–9 total shots).",
+        "Controlled the ball (57% possession, 1% pass accuracy vs 1%)."
+      ],
+      "motm": {
+        "name": "Felix Nmecha",
+        "team": "Borussia Dortmund",
+        "pos": "MID",
+        "goals": 1,
+        "assists": 0,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "3-4-2-1 vs 3-4-2-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 42.6,
+          "away": 57.4
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 9,
+          "away": 15
+        },
+        {
+          "label": "Shots on Target",
+          "home": 2,
+          "away": 5
+        },
+        {
+          "label": "Corners",
+          "home": 7,
+          "away": 7
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 33,
+          "away": 25
+        },
+        {
+          "label": "GK Saves",
+          "home": 4,
+          "away": 2
+        },
+        {
+          "label": "Fouls",
+          "home": 16,
+          "away": 7
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 1
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 42.6,
+          "away": 57.4
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 20.0,
+          "away": 50.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 40.5,
+          "away": 67.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 92.4,
+          "away": 70.0
+        },
+        {
+          "axis": "Pressure",
+          "home": 63.0,
+          "away": 63.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884736",
+      "season": 2026,
+      "matchday": 10,
+      "kickoff": "2026-11-20",
+      "homeSlug": "bayern",
+      "awaySlug": "koeln",
+      "homeName": "Bayern München",
+      "awayName": "1. FC Köln",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "result": "D",
+      "winner": "Draw",
+      "archetype": "Tactical Stalemate",
+      "reasons": [
+        "1. FC Köln created more on-target danger (1–4 SoT) but couldn't put it away.",
+        "Possession split 72%–28% with 17–7 total shots."
+      ],
+      "motm": {
+        "name": "Mikey Moore",
+        "team": "1. FC Köln",
+        "pos": "MID",
+        "goals": 1,
+        "assists": 0,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 3-5-1-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 71.5,
+          "away": 28.5
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.9,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 17,
+          "away": 7
+        },
+        {
+          "label": "Shots on Target",
+          "home": 1,
+          "away": 4
+        },
+        {
+          "label": "Corners",
+          "home": 5,
+          "away": 0
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 19,
+          "away": 48
+        },
+        {
+          "label": "GK Saves",
+          "home": 3,
+          "away": 0
+        },
+        {
+          "label": "Fouls",
+          "home": 6,
+          "away": 3
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 1,
+          "away": 2
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 71.5,
+          "away": 28.5
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.9,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 10.0,
+          "away": 40.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 76.5,
+          "away": 31.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 53.2,
+          "away": 100.0
+        },
+        {
+          "axis": "Pressure",
+          "home": 45.0,
+          "away": 0.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884742",
+      "season": 2026,
+      "matchday": 9,
+      "kickoff": "2026-11-08",
+      "homeSlug": "hoffenheim",
+      "awaySlug": "schalke",
+      "homeName": "TSG Hoffenheim",
+      "awayName": "Schalke 04",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "result": "H",
+      "winner": "TSG Hoffenheim",
+      "archetype": "Controlled Execution",
+      "reasons": [
+        "Brick-wall goalkeeping: 4 saves while allowing only 1 goal.",
+        "Edged key moments with 1% pass accuracy and 30 defensive stops."
+      ],
+      "motm": {
+        "name": "Fisnik Asllani",
+        "team": "TSG Hoffenheim",
+        "pos": "MID",
+        "goals": 1,
+        "assists": 1,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 78
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 48.8,
+          "away": 51.2
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "label": "Total Shots",
+          "home": 15,
+          "away": 23
+        },
+        {
+          "label": "Shots on Target",
+          "home": 7,
+          "away": 6
+        },
+        {
+          "label": "Corners",
+          "home": 6,
+          "away": 4
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 30,
+          "away": 28
+        },
+        {
+          "label": "GK Saves",
+          "home": 4,
+          "away": 5
+        },
+        {
+          "label": "Fouls",
+          "home": 10,
+          "away": 9
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 0,
+          "away": 2
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 48.8,
+          "away": 51.2
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "axis": "On Target",
+          "home": 70.0,
+          "away": 60.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 67.5,
+          "away": 100.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 84.0,
+          "away": 78.4
+        },
+        {
+          "axis": "Pressure",
+          "home": 54.0,
+          "away": 36.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884741",
+      "season": 2026,
+      "matchday": 9,
+      "kickoff": "2026-11-08",
+      "homeSlug": "freiburg",
+      "awaySlug": "union",
+      "homeName": "SC Freiburg",
+      "awayName": "Union Berlin",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "result": "H",
+      "winner": "SC Freiburg",
+      "archetype": "Total Domination",
+      "reasons": [
+        "Out-created Union Berlin 9–0 in shots on target (20–4 total shots).",
+        "Controlled the ball (59% possession, 1% pass accuracy vs 1%)."
+      ],
+      "motm": {
+        "name": "Frederik Ronnow",
+        "team": "Union Berlin",
+        "pos": "GK",
+        "goals": 0,
+        "assists": 0,
+        "sot": 0,
+        "saves": 8,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 4-1-3-2",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 59.2,
+          "away": 40.8
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.9,
+          "away": 0.7
+        },
+        {
+          "label": "Total Shots",
+          "home": 20,
+          "away": 4
+        },
+        {
+          "label": "Shots on Target",
+          "home": 9,
+          "away": 0
+        },
+        {
+          "label": "Corners",
+          "home": 5,
+          "away": 1
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 15,
+          "away": 21
+        },
+        {
+          "label": "GK Saves",
+          "home": 0,
+          "away": 8
+        },
+        {
+          "label": "Fouls",
+          "home": 10,
+          "away": 17
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 2
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 59.2,
+          "away": 40.8
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.9,
+          "away": 0.7
+        },
+        {
+          "axis": "On Target",
+          "home": 90.0,
+          "away": 0.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 90.0,
+          "away": 18.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 42.0,
+          "away": 58.8
+        },
+        {
+          "axis": "Pressure",
+          "home": 45.0,
+          "away": 9.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884738",
+      "season": 2026,
+      "matchday": 9,
+      "kickoff": "2026-11-08",
+      "homeSlug": "koeln",
+      "awaySlug": "leverkusen",
+      "homeName": "1. FC Köln",
+      "awayName": "Bayer Leverkusen",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "result": "A",
+      "winner": "Bayer Leverkusen",
+      "archetype": "Total Domination",
+      "reasons": [
+        "Out-created 1. FC Köln 8–6 in shots on target (14–12 total shots).",
+        "Controlled the ball (62% possession, 1% pass accuracy vs 1%).",
+        "Brick-wall goalkeeping: 5 saves while allowing only 1 goal."
+      ],
+      "motm": {
+        "name": "Patrik Schick",
+        "team": "Bayer Leverkusen",
+        "pos": "FWD",
+        "goals": 1,
+        "assists": 0,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "3-5-2 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 38.3,
+          "away": 61.7
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.9,
+          "away": 0.9
+        },
+        {
+          "label": "Total Shots",
+          "home": 12,
+          "away": 14
+        },
+        {
+          "label": "Shots on Target",
+          "home": 6,
+          "away": 8
+        },
+        {
+          "label": "Corners",
+          "home": 2,
+          "away": 6
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 33,
+          "away": 27
+        },
+        {
+          "label": "GK Saves",
+          "home": 6,
+          "away": 5
+        },
+        {
+          "label": "Fouls",
+          "home": 12,
+          "away": 12
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 6,
+          "away": 5
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 38.3,
+          "away": 61.7
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.9,
+          "away": 0.9
+        },
+        {
+          "axis": "On Target",
+          "home": 60.0,
+          "away": 80.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 54.0,
+          "away": 63.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 92.4,
+          "away": 75.6
+        },
+        {
+          "axis": "Pressure",
+          "home": 18.0,
+          "away": 54.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884743",
+      "season": 2026,
+      "matchday": 9,
+      "kickoff": "2026-11-07",
+      "homeSlug": "stuttgart",
+      "awaySlug": "bremen",
+      "homeName": "VfB Stuttgart",
+      "awayName": "Werder Bremen",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "result": "H",
+      "winner": "VfB Stuttgart",
+      "archetype": "Clinical Counter-Punch",
+      "reasons": [
+        "Thrived without the ball: won despite only 42% possession via direct transitions.",
+        "Brick-wall goalkeeping: 5 saves while allowing only 0 goals."
+      ],
+      "motm": {
+        "name": "Maximilian Mittelstädt",
+        "team": "VfB Stuttgart",
+        "pos": "MID",
+        "goals": 1,
+        "assists": 0,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "3-4-2-1 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 42.4,
+          "away": 57.6
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 13,
+          "away": 24
+        },
+        {
+          "label": "Shots on Target",
+          "home": 5,
+          "away": 5
+        },
+        {
+          "label": "Corners",
+          "home": 4,
+          "away": 4
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 25,
+          "away": 26
+        },
+        {
+          "label": "GK Saves",
+          "home": 5,
+          "away": 4
+        },
+        {
+          "label": "Fouls",
+          "home": 6,
+          "away": 8
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 0,
+          "away": 3
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 42.4,
+          "away": 57.6
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 50.0,
+          "away": 50.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 58.5,
+          "away": 100.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 70.0,
+          "away": 72.8
+        },
+        {
+          "axis": "Pressure",
+          "home": 36.0,
+          "away": 36.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884737",
+      "season": 2026,
+      "matchday": 9,
+      "kickoff": "2026-11-07",
+      "homeSlug": "paderborn",
+      "awaySlug": "frankfurt",
+      "homeName": "Paderborn",
+      "awayName": "Eintracht Frankfurt",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "result": "D",
+      "winner": "Draw",
+      "archetype": "Chaotic Goal-Fest Draw",
+      "reasons": [
+        "Possession split 51%–49% with 11–16 total shots."
+      ],
+      "motm": {
+        "name": "Jonathan Burkardt",
+        "team": "Eintracht Frankfurt",
+        "pos": "FWD",
+        "goals": 2,
+        "assists": 0,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "3-5-2 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 50.9,
+          "away": 49.1
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 11,
+          "away": 16
+        },
+        {
+          "label": "Shots on Target",
+          "home": 3,
+          "away": 3
+        },
+        {
+          "label": "Corners",
+          "home": 2,
+          "away": 6
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 33,
+          "away": 25
+        },
+        {
+          "label": "GK Saves",
+          "home": 1,
+          "away": 1
+        },
+        {
+          "label": "Fouls",
+          "home": 14,
+          "away": 13
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 1,
+          "away": 1
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 50.9,
+          "away": 49.1
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 30.0,
+          "away": 30.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 49.5,
+          "away": 72.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 92.4,
+          "away": 70.0
+        },
+        {
+          "axis": "Pressure",
+          "home": 18.0,
+          "away": 54.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884745",
+      "season": 2026,
+      "matchday": 9,
+      "kickoff": "2026-11-07",
+      "homeSlug": "dortmund",
+      "awaySlug": "elversberg",
+      "homeName": "Borussia Dortmund",
+      "awayName": "SV Elversberg",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "result": "H",
+      "winner": "Borussia Dortmund",
+      "archetype": "Goalkeeper Masterclass",
+      "reasons": [
+        "Brick-wall goalkeeping: 6 saves while allowing only 1 goal.",
+        "Edged key moments with 1% pass accuracy and 32 defensive stops."
+      ],
+      "motm": {
+        "name": "Felix Nmecha",
+        "team": "Borussia Dortmund",
+        "pos": "MID",
+        "goals": 2,
+        "assists": 0,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-3-3 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 51.1,
+          "away": 48.9
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 19,
+          "away": 16
+        },
+        {
+          "label": "Shots on Target",
+          "home": 6,
+          "away": 7
+        },
+        {
+          "label": "Corners",
+          "home": 6,
+          "away": 6
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 32,
+          "away": 28
+        },
+        {
+          "label": "GK Saves",
+          "home": 6,
+          "away": 4
+        },
+        {
+          "label": "Fouls",
+          "home": 14,
+          "away": 11
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 3,
+          "away": 1
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 51.1,
+          "away": 48.9
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 60.0,
+          "away": 70.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 85.5,
+          "away": 72.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 89.6,
+          "away": 78.4
+        },
+        {
+          "axis": "Pressure",
+          "home": 54.0,
+          "away": 54.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884744",
+      "season": 2026,
+      "matchday": 9,
+      "kickoff": "2026-11-07",
+      "homeSlug": "leipzig",
+      "awaySlug": "augsburg",
+      "homeName": "RB Leipzig",
+      "awayName": "FC Augsburg",
+      "homeGoals": 5,
+      "awayGoals": 2,
+      "result": "H",
+      "winner": "RB Leipzig",
+      "archetype": "High-Octane Thriller",
+      "reasons": [
+        "Controlled the ball (65% possession, 1% pass accuracy vs 1%).",
+        "Edged key moments with 1% pass accuracy and 23 defensive stops."
+      ],
+      "motm": {
+        "name": "Christopher Nkunku",
+        "team": "RB Leipzig",
+        "pos": "MID",
+        "goals": 1,
+        "assists": 1,
+        "sot": 1,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 3-4-2-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 64.9,
+          "away": 35.1
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.9,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 17,
+          "away": 13
+        },
+        {
+          "label": "Shots on Target",
+          "home": 7,
+          "away": 8
+        },
+        {
+          "label": "Corners",
+          "home": 2,
+          "away": 2
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 23,
+          "away": 42
+        },
+        {
+          "label": "GK Saves",
+          "home": 6,
+          "away": 2
+        },
+        {
+          "label": "Fouls",
+          "home": 6,
+          "away": 7
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 1,
+          "away": 2
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 64.9,
+          "away": 35.1
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.9,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 70.0,
+          "away": 80.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 76.5,
+          "away": 58.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 64.4,
+          "away": 100.0
+        },
+        {
+          "axis": "Pressure",
+          "home": 18.0,
+          "away": 18.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884740",
+      "season": 2026,
+      "matchday": 9,
+      "kickoff": "2026-11-07",
+      "homeSlug": "mainz",
+      "awaySlug": "bayern",
+      "homeName": "Mainz 05",
+      "awayName": "Bayern München",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "result": "A",
+      "winner": "Bayern München",
+      "archetype": "Total Domination",
+      "reasons": [
+        "Out-created Mainz 05 9–1 in shots on target (26–11 total shots).",
+        "Controlled the ball (69% possession, 1% pass accuracy vs 1%)."
+      ],
+      "motm": {
+        "name": "Harry Kane",
+        "team": "Bayern München",
+        "pos": "FWD",
+        "goals": 0,
+        "assists": 2,
+        "sot": 1,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "3-5-2 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 31.2,
+          "away": 68.8
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.7,
+          "away": 0.9
+        },
+        {
+          "label": "Total Shots",
+          "home": 11,
+          "away": 26
+        },
+        {
+          "label": "Shots on Target",
+          "home": 1,
+          "away": 9
+        },
+        {
+          "label": "Corners",
+          "home": 7,
+          "away": 8
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 41,
+          "away": 34
+        },
+        {
+          "label": "GK Saves",
+          "home": 6,
+          "away": 0
+        },
+        {
+          "label": "Fouls",
+          "home": 8,
+          "away": 8
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 0,
+          "away": 1
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 31.2,
+          "away": 68.8
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.7,
+          "away": 0.9
+        },
+        {
+          "axis": "On Target",
+          "home": 10.0,
+          "away": 90.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 49.5,
+          "away": 100.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 100.0,
+          "away": 95.2
+        },
+        {
+          "axis": "Pressure",
+          "home": 63.0,
+          "away": 72.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884739",
+      "season": 2026,
+      "matchday": 9,
+      "kickoff": "2026-11-06",
+      "homeSlug": "hamburg",
+      "awaySlug": "gladbach",
+      "homeName": "Hamburger SV",
+      "awayName": "Borussia Mönchengladbach",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "result": "H",
+      "winner": "Hamburger SV",
+      "archetype": "Total Domination",
+      "reasons": [
+        "Out-created Borussia Mönchengladbach 9–6 in shots on target (18–19 total shots).",
+        "Controlled the ball (62% possession, 1% pass accuracy vs 1%).",
+        "Brick-wall goalkeeping: 4 saves while allowing only 1 goal."
+      ],
+      "motm": {
+        "name": "Albert Grønbaek",
+        "team": "Hamburger SV",
+        "pos": "FWD",
+        "goals": 1,
+        "assists": 1,
+        "sot": 1,
+        "saves": 0,
+        "minutes": 80
+      },
+      "referee": null,
+      "formations": "3-5-2 vs 3-4-2-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 61.7,
+          "away": 38.3
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "label": "Total Shots",
+          "home": 18,
+          "away": 19
+        },
+        {
+          "label": "Shots on Target",
+          "home": 9,
+          "away": 6
+        },
+        {
+          "label": "Corners",
+          "home": 5,
+          "away": 3
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 26,
+          "away": 22
+        },
+        {
+          "label": "GK Saves",
+          "home": 4,
+          "away": 6
+        },
+        {
+          "label": "Fouls",
+          "home": 6,
+          "away": 16
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 1,
+          "away": 1
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 61.7,
+          "away": 38.3
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "axis": "On Target",
+          "home": 90.0,
+          "away": 60.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 81.0,
+          "away": 85.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 72.8,
+          "away": 61.6
+        },
+        {
+          "axis": "Pressure",
+          "home": 45.0,
+          "away": 27.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884752",
+      "season": 2026,
+      "matchday": 8,
+      "kickoff": "2026-11-01",
+      "homeSlug": "frankfurt",
+      "awaySlug": "hamburg",
+      "homeName": "Eintracht Frankfurt",
+      "awayName": "Hamburger SV",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "result": "H",
+      "winner": "Eintracht Frankfurt",
+      "archetype": "Controlled Execution",
+      "reasons": [
+        "Out-created Hamburger SV 10–3 in shots on target (15–12 total shots).",
+        "Edged key moments with 1% pass accuracy and 27 defensive stops."
+      ],
+      "motm": {
+        "name": "Daniel Heuer Fernandes",
+        "team": "Hamburger SV",
+        "pos": "GK",
+        "goals": 0,
+        "assists": 0,
+        "sot": 0,
+        "saves": 8,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 3-4-2-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 51.9,
+          "away": 48.1
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "label": "Total Shots",
+          "home": 15,
+          "away": 12
+        },
+        {
+          "label": "Shots on Target",
+          "home": 10,
+          "away": 3
+        },
+        {
+          "label": "Corners",
+          "home": 6,
+          "away": 6
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 27,
+          "away": 45
+        },
+        {
+          "label": "GK Saves",
+          "home": 3,
+          "away": 8
+        },
+        {
+          "label": "Fouls",
+          "home": 10,
+          "away": 10
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 4
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 51.9,
+          "away": 48.1
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "axis": "On Target",
+          "home": 100.0,
+          "away": 30.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 67.5,
+          "away": 54.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 75.6,
+          "away": 100.0
+        },
+        {
+          "axis": "Pressure",
+          "home": 54.0,
+          "away": 54.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884750",
+      "season": 2026,
+      "matchday": 8,
+      "kickoff": "2026-11-01",
+      "homeSlug": "union",
+      "awaySlug": "koeln",
+      "homeName": "Union Berlin",
+      "awayName": "1. FC Köln",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "result": "D",
+      "winner": "Draw",
+      "archetype": "Tactical Stalemate",
+      "reasons": [
+        "Possession split 37%–63% with 5–14 total shots."
+      ],
+      "motm": {
+        "name": "Janik Haberer",
+        "team": "Union Berlin",
+        "pos": "MID",
+        "goals": 1,
+        "assists": 0,
+        "sot": 1,
+        "saves": 0,
+        "minutes": 74
+      },
+      "referee": null,
+      "formations": "3-4-1-2 vs 4-4-2",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 37.2,
+          "away": 62.8
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.9
+        },
+        {
+          "label": "Total Shots",
+          "home": 5,
+          "away": 14
+        },
+        {
+          "label": "Shots on Target",
+          "home": 2,
+          "away": 2
+        },
+        {
+          "label": "Corners",
+          "home": 2,
+          "away": 6
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 31,
+          "away": 14
+        },
+        {
+          "label": "GK Saves",
+          "home": 1,
+          "away": 1
+        },
+        {
+          "label": "Fouls",
+          "home": 11,
+          "away": 10
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 4,
+          "away": 3
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 37.2,
+          "away": 62.8
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.9
+        },
+        {
+          "axis": "On Target",
+          "home": 20.0,
+          "away": 20.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 22.5,
+          "away": 63.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 86.8,
+          "away": 39.2
+        },
+        {
+          "axis": "Pressure",
+          "home": 18.0,
+          "away": 54.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884754",
+      "season": 2026,
+      "matchday": 8,
+      "kickoff": "2026-10-31",
+      "homeSlug": "bayern",
+      "awaySlug": "dortmund",
+      "homeName": "Bayern München",
+      "awayName": "Borussia Dortmund",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "result": "D",
+      "winner": "Draw",
+      "archetype": "Chaotic Goal-Fest Draw",
+      "reasons": [
+        "Possession split 56%–44% with 23–12 total shots."
+      ],
+      "motm": {
+        "name": "Konrad Laimer",
+        "team": "Bayern München",
+        "pos": "DEF",
+        "goals": 1,
+        "assists": 0,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 3-4-2-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 55.5,
+          "away": 44.5
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.9,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 23,
+          "away": 12
+        },
+        {
+          "label": "Shots on Target",
+          "home": 5,
+          "away": 6
+        },
+        {
+          "label": "Corners",
+          "home": 5,
+          "away": 2
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 25,
+          "away": 33
+        },
+        {
+          "label": "GK Saves",
+          "home": 4,
+          "away": 3
+        },
+        {
+          "label": "Fouls",
+          "home": 11,
+          "away": 6
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 1
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 55.5,
+          "away": 44.5
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.9,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 50.0,
+          "away": 60.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 100.0,
+          "away": 54.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 70.0,
+          "away": 92.4
+        },
+        {
+          "axis": "Pressure",
+          "home": 45.0,
+          "away": 18.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884751",
+      "season": 2026,
+      "matchday": 8,
+      "kickoff": "2026-10-31",
+      "homeSlug": "augsburg",
+      "awaySlug": "freiburg",
+      "homeName": "FC Augsburg",
+      "awayName": "SC Freiburg",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "result": "A",
+      "winner": "SC Freiburg",
+      "archetype": "Controlled Execution",
+      "reasons": [
+        "Lethal finishing: scored 2 goals from just 2 shots on target (100% conversion).",
+        "Brick-wall goalkeeping: 4 saves while allowing only 1 goal.",
+        "Won the physical midfield battle (32 tackles + interceptions vs 27)."
+      ],
+      "motm": {
+        "name": "Michael Gregoritsch",
+        "team": "FC Augsburg",
+        "pos": "FWD",
+        "goals": 1,
+        "assists": 0,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 76
+      },
+      "referee": null,
+      "formations": "3-4-2-1 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 51.5,
+          "away": 48.5
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 15,
+          "away": 10
+        },
+        {
+          "label": "Shots on Target",
+          "home": 5,
+          "away": 2
+        },
+        {
+          "label": "Corners",
+          "home": 1,
+          "away": 2
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 27,
+          "away": 32
+        },
+        {
+          "label": "GK Saves",
+          "home": 0,
+          "away": 4
+        },
+        {
+          "label": "Fouls",
+          "home": 7,
+          "away": 11
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 0,
+          "away": 3
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 51.5,
+          "away": 48.5
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 50.0,
+          "away": 20.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 67.5,
+          "away": 45.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 75.6,
+          "away": 89.6
+        },
+        {
+          "axis": "Pressure",
+          "home": 9.0,
+          "away": 18.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884748",
+      "season": 2026,
+      "matchday": 8,
+      "kickoff": "2026-10-31",
+      "homeSlug": "bremen",
+      "awaySlug": "hoffenheim",
+      "homeName": "Werder Bremen",
+      "awayName": "TSG Hoffenheim",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "result": "H",
+      "winner": "Werder Bremen",
+      "archetype": "Clinical Counter-Punch",
+      "reasons": [
+        "Out-created TSG Hoffenheim 4–2 in shots on target (18–16 total shots).",
+        "Thrived without the ball: won despite only 41% possession via direct transitions.",
+        "Won the physical midfield battle (40 tackles + interceptions vs 29)."
+      ],
+      "motm": {
+        "name": "Niclas Füllkrug",
+        "team": "Werder Bremen",
+        "pos": "FWD",
+        "goals": 1,
+        "assists": 0,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 3-5-2",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 41.4,
+          "away": 58.6
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.7,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 18,
+          "away": 16
+        },
+        {
+          "label": "Shots on Target",
+          "home": 4,
+          "away": 2
+        },
+        {
+          "label": "Corners",
+          "home": 8,
+          "away": 4
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 40,
+          "away": 29
+        },
+        {
+          "label": "GK Saves",
+          "home": 1,
+          "away": 2
+        },
+        {
+          "label": "Fouls",
+          "home": 11,
+          "away": 11
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 3,
+          "away": 0
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 41.4,
+          "away": 58.6
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.7,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 40.0,
+          "away": 20.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 81.0,
+          "away": 72.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 100.0,
+          "away": 81.2
+        },
+        {
+          "axis": "Pressure",
+          "home": 72.0,
+          "away": 36.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884753",
+      "season": 2026,
+      "matchday": 8,
+      "kickoff": "2026-10-31",
+      "homeSlug": "leverkusen",
+      "awaySlug": "stuttgart",
+      "homeName": "Bayer Leverkusen",
+      "awayName": "VfB Stuttgart",
+      "homeGoals": 2,
+      "awayGoals": 4,
+      "result": "A",
+      "winner": "VfB Stuttgart",
+      "archetype": "Smash & Grab",
+      "reasons": [
+        "Thrived without the ball: won despite only 37% possession via direct transitions.",
+        "Won the physical midfield battle (34 tackles + interceptions vs 18)."
+      ],
+      "motm": {
+        "name": "Ermedin Demirovic",
+        "team": "VfB Stuttgart",
+        "pos": "FWD",
+        "goals": 2,
+        "assists": 0,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 4-2-3-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 63.2,
+          "away": 36.8
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "label": "Total Shots",
+          "home": 24,
+          "away": 15
+        },
+        {
+          "label": "Shots on Target",
+          "home": 8,
+          "away": 7
+        },
+        {
+          "label": "Corners",
+          "home": 12,
+          "away": 3
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 18,
+          "away": 34
+        },
+        {
+          "label": "GK Saves",
+          "home": 3,
+          "away": 6
+        },
+        {
+          "label": "Fouls",
+          "home": 9,
+          "away": 13
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 4,
+          "away": 4
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 63.2,
+          "away": 36.8
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "axis": "On Target",
+          "home": 80.0,
+          "away": 70.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 100.0,
+          "away": 67.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 50.4,
+          "away": 95.2
+        },
+        {
+          "axis": "Pressure",
+          "home": 100.0,
+          "away": 27.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884747",
+      "season": 2026,
+      "matchday": 8,
+      "kickoff": "2026-10-31",
+      "homeSlug": "schalke",
+      "awaySlug": "leipzig",
+      "homeName": "Schalke 04",
+      "awayName": "RB Leipzig",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "result": "A",
+      "winner": "RB Leipzig",
+      "archetype": "Total Domination",
+      "reasons": [
+        "Out-created Schalke 04 10–1 in shots on target (18–6 total shots).",
+        "Controlled the ball (60% possession, 1% pass accuracy vs 1%)."
+      ],
+      "motm": {
+        "name": "Antonio Nusa",
+        "team": "RB Leipzig",
+        "pos": "MID",
+        "goals": 1,
+        "assists": 1,
+        "sot": 3,
+        "saves": 0,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "4-3-2-1 vs 4-5-1",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 39.7,
+          "away": 60.3
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.9
+        },
+        {
+          "label": "Total Shots",
+          "home": 6,
+          "away": 18
+        },
+        {
+          "label": "Shots on Target",
+          "home": 1,
+          "away": 10
+        },
+        {
+          "label": "Corners",
+          "home": 3,
+          "away": 7
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 35,
+          "away": 16
+        },
+        {
+          "label": "GK Saves",
+          "home": 8,
+          "away": 1
+        },
+        {
+          "label": "Fouls",
+          "home": 16,
+          "away": 16
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 0
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 39.7,
+          "away": 60.3
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.9
+        },
+        {
+          "axis": "On Target",
+          "home": 10.0,
+          "away": 100.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 27.0,
+          "away": 81.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 98.0,
+          "away": 44.8
+        },
+        {
+          "axis": "Pressure",
+          "home": 27.0,
+          "away": 63.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884749",
+      "season": 2026,
+      "matchday": 8,
+      "kickoff": "2026-10-31",
+      "homeSlug": "gladbach",
+      "awaySlug": "paderborn",
+      "homeName": "Borussia Mönchengladbach",
+      "awayName": "Paderborn",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "result": "D",
+      "winner": "Draw",
+      "archetype": "Shared Spoils",
+      "reasons": [
+        "Possession split 43%–57% with 12–13 total shots."
+      ],
+      "motm": {
+        "name": "Daniel Batz",
+        "team": "Borussia Mönchengladbach",
+        "pos": "GK",
+        "goals": 0,
+        "assists": 0,
+        "sot": 0,
+        "saves": 4,
+        "minutes": 90
+      },
+      "referee": null,
+      "formations": "3-4-2-1 vs 3-1-4-2",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 43.0,
+          "away": 57.0
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.7,
+          "away": 0.8
+        },
+        {
+          "label": "Total Shots",
+          "home": 12,
+          "away": 13
+        },
+        {
+          "label": "Shots on Target",
+          "home": 4,
+          "away": 4
+        },
+        {
+          "label": "Corners",
+          "home": 4,
+          "away": 7
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 21,
+          "away": 27
+        },
+        {
+          "label": "GK Saves",
+          "home": 4,
+          "away": 4
+        },
+        {
+          "label": "Fouls",
+          "home": 10,
+          "away": 9
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 2,
+          "away": 3
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 43.0,
+          "away": 57.0
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.7,
+          "away": 0.8
+        },
+        {
+          "axis": "On Target",
+          "home": 40.0,
+          "away": 40.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 54.0,
+          "away": 58.5
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 58.8,
+          "away": 75.6
+        },
+        {
+          "axis": "Pressure",
+          "home": 36.0,
+          "away": 63.0
+        }
+      ]
+    },
+    {
+      "matchId": "401884746",
+      "season": 2026,
+      "matchday": 8,
+      "kickoff": "2026-10-30",
+      "homeSlug": "elversberg",
+      "awaySlug": "mainz",
+      "homeName": "SV Elversberg",
+      "awayName": "Mainz 05",
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "result": "H",
+      "winner": "SV Elversberg",
+      "archetype": "High-Octane Thriller",
+      "reasons": [
+        "Out-created Mainz 05 6–2 in shots on target (13–10 total shots).",
+        "Disciplinary swing: Mainz 05 received a red card."
+      ],
+      "motm": {
+        "name": "Cole Campbell",
+        "team": "SV Elversberg",
+        "pos": "DEF",
+        "goals": 1,
+        "assists": 0,
+        "sot": 2,
+        "saves": 0,
+        "minutes": 13
+      },
+      "referee": null,
+      "formations": "4-2-3-1 vs 3-5-2",
+      "stats": [
+        {
+          "label": "Possession %",
+          "home": 54.1,
+          "away": 45.9
+        },
+        {
+          "label": "Pass Accuracy %",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "label": "Total Shots",
+          "home": 13,
+          "away": 10
+        },
+        {
+          "label": "Shots on Target",
+          "home": 6,
+          "away": 2
+        },
+        {
+          "label": "Corners",
+          "home": 5,
+          "away": 11
+        },
+        {
+          "label": "Tackles + Interceptions",
+          "home": 19,
+          "away": 22
+        },
+        {
+          "label": "GK Saves",
+          "home": 1,
+          "away": 2
+        },
+        {
+          "label": "Fouls",
+          "home": 8,
+          "away": 22
+        },
+        {
+          "label": "Yellow Cards",
+          "home": 0,
+          "away": 3
+        }
+      ],
+      "radar": [
+        {
+          "axis": "Possession",
+          "home": 54.1,
+          "away": 45.9
+        },
+        {
+          "axis": "Pass Acc",
+          "home": 0.8,
+          "away": 0.7
+        },
+        {
+          "axis": "On Target",
+          "home": 60.0,
+          "away": 20.0
+        },
+        {
+          "axis": "Shot Vol",
+          "home": 58.5,
+          "away": 45.0
+        },
+        {
+          "axis": "Press/Duels",
+          "home": 53.2,
+          "away": 61.6
+        },
+        {
+          "axis": "Pressure",
+          "home": 45.0,
+          "away": 99.0
+        }
+      ]
+    }
+  ]
+}

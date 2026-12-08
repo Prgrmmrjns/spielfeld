@@ -44,6 +44,7 @@ jobs:
           PYTHONPATH=. python -m pipeline.model.lineup_whatif --train
           PYTHONPATH=. python -m pipeline.model.pro_ensemble
           PYTHONPATH=. python -m pipeline.export.xi_lab_export
+          PYTHONPATH=. python -m pipeline.export.banger_export
           cp -f data/processed/pro_multi_league_features.parquet dataset/europe_6leagues_features.parquet || true
 
       - name: Publish updated dataset version to Kaggle

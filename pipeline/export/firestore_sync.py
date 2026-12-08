@@ -23,6 +23,8 @@ ARTIFACT_DOCS = [
     "metrics",
     "model_zoo",
     "xi_lab",
+    "kickbase_scout",
+    "match_autopsy",
     "player_impact",
     "track_record",
     "ablation",
