@@ -2,128 +2,128 @@
   "features": [
     {
       "feature": "elo_diff",
-      "mean_abs_shap": 0.1875459407179827
+      "mean_abs_shap": 0.19008883102930604
     },
     {
       "feature": "elo_home",
-      "mean_abs_shap": 0.10696110659615925
-    },
-    {
-      "feature": "h2h_home_win_rate",
-      "mean_abs_shap": 0.061824043845336185
-    },
-    {
-      "feature": "scorer_depth_away",
-      "mean_abs_shap": 0.06177326903892738
+      "mean_abs_shap": 0.10519973093603624
     },
     {
       "feature": "form_gd_away_5",
-      "mean_abs_shap": 0.06157494377637404
+      "mean_abs_shap": 0.0626815673777851
     },
     {
-      "feature": "player_strength_diff",
-      "mean_abs_shap": 0.047148802089810427
+      "feature": "h2h_home_win_rate",
+      "mean_abs_shap": 0.062158370184602164
     },
     {
-      "feature": "form_pts_home_5",
-      "mean_abs_shap": 0.045003561747163384
+      "feature": "scorer_depth_away",
+      "mean_abs_shap": 0.0611375070553808
     },
     {
       "feature": "home_form_home_5",
-      "mean_abs_shap": 0.04455672628629584
+      "mean_abs_shap": 0.04643694977055548
     },
     {
-      "feature": "elo_away",
-      "mean_abs_shap": 0.04168240342185088
+      "feature": "player_strength_diff",
+      "mean_abs_shap": 0.04564103986627786
+    },
+    {
+      "feature": "form_pts_home_5",
+      "mean_abs_shap": 0.043505494705337155
     },
     {
       "feature": "form_gd_home_5",
-      "mean_abs_shap": 0.03981121596801584
-    },
-    {
-      "feature": "gd_home",
-      "mean_abs_shap": 0.03836944798674529
+      "mean_abs_shap": 0.039486999169548634
     },
     {
       "feature": "pts_home",
-      "mean_abs_shap": 0.036761486437669307
+      "mean_abs_shap": 0.039161470268924164
+    },
+    {
+      "feature": "elo_away",
+      "mean_abs_shap": 0.038642039912713644
     },
     {
       "feature": "top_scorer_goals_home",
-      "mean_abs_shap": 0.03372505338356329
+      "mean_abs_shap": 0.035255024099461414
+    },
+    {
+      "feature": "gd_home",
+      "mean_abs_shap": 0.034782928970582154
     },
     {
       "feature": "away_form_away_5",
-      "mean_abs_shap": 0.03351431623608878
-    },
-    {
-      "feature": "scorer_depth_home",
-      "mean_abs_shap": 0.03137842610136178
-    },
-    {
-      "feature": "rest_days_home",
-      "mean_abs_shap": 0.02983943793880915
-    },
-    {
-      "feature": "gd_away",
-      "mean_abs_shap": 0.029749165735504228
-    },
-    {
-      "feature": "top_scorer_goals_away",
-      "mean_abs_shap": 0.02958671627089094
-    },
-    {
-      "feature": "squad_goals_home_5",
-      "mean_abs_shap": 0.02736917650423636
+      "mean_abs_shap": 0.03398480196869203
     },
     {
       "feature": "rank_diff",
-      "mean_abs_shap": 0.0270466563160807
+      "mean_abs_shap": 0.03299315367783082
     },
     {
-      "feature": "h2h_games",
-      "mean_abs_shap": 0.025816403100619174
+      "feature": "top_scorer_goals_away",
+      "mean_abs_shap": 0.03158501580028067
     },
     {
-      "feature": "rest_diff",
-      "mean_abs_shap": 0.0255478032199171
+      "feature": "rest_days_home",
+      "mean_abs_shap": 0.03156871518474367
+    },
+    {
+      "feature": "squad_goals_home_5",
+      "mean_abs_shap": 0.030098091703025368
+    },
+    {
+      "feature": "gd_away",
+      "mean_abs_shap": 0.029137712201550345
+    },
+    {
+      "feature": "scorer_depth_home",
+      "mean_abs_shap": 0.028688095486877774
     },
     {
       "feature": "form_pts_home_10",
-      "mean_abs_shap": 0.02414942653810683
+      "mean_abs_shap": 0.028592604500327915
     },
     {
-      "feature": "pts_away",
-      "mean_abs_shap": 0.02161106373137908
-    },
-    {
-      "feature": "form_pts_away_10",
-      "mean_abs_shap": 0.021480030164493288
-    },
-    {
-      "feature": "rank_home",
-      "mean_abs_shap": 0.020928804662961487
-    },
-    {
-      "feature": "squad_goals_away_5",
-      "mean_abs_shap": 0.020662551928183146
-    },
-    {
-      "feature": "pts_diff",
-      "mean_abs_shap": 0.020369884751375366
+      "feature": "h2h_games",
+      "mean_abs_shap": 0.027387188826422326
     },
     {
       "feature": "form_pts_away_5",
-      "mean_abs_shap": 0.020346323278619644
+      "mean_abs_shap": 0.022382231142070018
+    },
+    {
+      "feature": "rank_home",
+      "mean_abs_shap": 0.022259415014328494
+    },
+    {
+      "feature": "squad_goals_away_5",
+      "mean_abs_shap": 0.021717512480641934
+    },
+    {
+      "feature": "rest_diff",
+      "mean_abs_shap": 0.02124904164697791
+    },
+    {
+      "feature": "form_pts_away_10",
+      "mean_abs_shap": 0.02067942046737839
+    },
+    {
+      "feature": "pts_away",
+      "mean_abs_shap": 0.01917251895345946
+    },
+    {
+      "feature": "pts_diff",
+      "mean_abs_shap": 0.01856945009209566
     },
     {
       "feature": "rank_away",
-      "mean_abs_shap": 0.016276986467213046
+      "mean_abs_shap": 0.017500335324640924
     },
     {
       "feature": "rest_days_away",
-      "mean_abs_shap": 0.013982996418052089
+      "mean_abs_shap": 0.012795906669999671
     }
   ],
-  "n_samples": 108
+  "n_samples": 117
 }
